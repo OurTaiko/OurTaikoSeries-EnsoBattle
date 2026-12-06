@@ -1,7 +1,7 @@
 # OurTaikoSeries-EnsoBattle
 
 The content of the Enso Battle (演奏バトル) series of OurTaikoPlay: its pictures, sounds, baked
-animations and story scripts. Private: do not publish or redistribute.
+animations and story scripts.
 
 - Mounted in the game as a git submodule at
   `Packages/org.ourtaiko.series.ensobattle/Runtime/Resources/EnsoBattle/`. The series' code lives in
