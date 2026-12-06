@@ -1,0 +1,182 @@
+{
+  "id": "boss_2",
+  "kind": "boss",
+  "title": {
+    "ja": "ゴーストウッド",
+    "en": "Ghost Wood"
+  },
+  "visual": "pytaiko-green",
+  "stage": 2,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "boss",
+    "stage": 2,
+    "from": "stage_forest",
+    "to": "stage_forest",
+    "vignette": true,
+    "entry": "slam",
+    "rest": [
+      27,
+      -7
+    ],
+    "fall": 115,
+    "land": 132,
+    "line_alpha": 1,
+    "aura": {
+      "key": "boss_aura_ghost_wood",
+      "x": 961,
+      "y": 324,
+      "s": 2,
+      "at": 272,
+      "peak": 0.55
+    },
+    "name": {
+      "ja": "ゴーストウッド",
+      "en": "Ghost Wood"
+    },
+    "emblem": "boss_emblem_plains",
+    "fill": [
+      205,
+      245,
+      30,
+      255
+    ],
+    "glow": [
+      100,
+      180,
+      0,
+      255
+    ],
+    "sub_fill": [
+      215,
+      245,
+      90,
+      255
+    ]
+  },
+  "music": "bgm_boss",
+  "cues": [
+    [
+      115,
+      "se_boss_fall"
+    ],
+    [
+      132,
+      "se_boss_land"
+    ],
+    [
+      187,
+      "se_boss_title"
+    ],
+    [
+      187,
+      "vo_boss_amt"
+    ],
+    [
+      240,
+      "se_boss_subtitle"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "boss_vignette": [
+      0,
+      0
+    ],
+    "boss_aura_ghost_wood": [
+      0,
+      0
+    ],
+    "boss_lines": [
+      0,
+      0
+    ],
+    "boss_title_band": [
+      0,
+      0
+    ],
+    "boss_title_line": [
+      0,
+      0
+    ],
+    "boss_emblem_plains": [
+      0,
+      0
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_2": {
+      "ja": "草原の結界",
+      "en": "Plains Barrier",
+      "zh": "草原结界",
+      "ko": "초원의 결계"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "boss_vignette",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_aura_ghost_wood",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_lines",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_band",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_line",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_emblem_plains",
+          "x": 0,
+          "y": 0,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_boss_fall",
+        "se_boss_land",
+        "se_boss_title",
+        "vo_boss_amt",
+        "se_boss_subtitle"
+      ]
+    }
+  ]
+}

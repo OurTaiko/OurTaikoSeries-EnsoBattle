@@ -1,0 +1,134 @@
+{
+  "id": "stage_9",
+  "kind": "stage",
+  "title": {
+    "ja": "さいはて",
+    "en": "World's End"
+  },
+  "visual": "pytaiko-green",
+  "stage": 9,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "stage",
+    "stage": 9,
+    "key": "stage9",
+    "from": "stage_lava",
+    "to": "stage_lands_end",
+    "ambience": "se_amb_lands_end",
+    "title_y": 278,
+    "fill": [
+      231,
+      232,
+      231,
+      255
+    ],
+    "line": [
+      70,
+      40,
+      100,
+      255
+    ],
+    "accent": [
+      214,
+      215,
+      214,
+      255
+    ],
+    "shadow": 0.449
+  },
+  "music": "bgm",
+  "cues": [
+    [
+      200,
+      "se_amb_lands_end"
+    ],
+    [
+      222,
+      "vo_stage_amt"
+    ],
+    [
+      237,
+      "se_stage_enemies"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "stage9_shadows": [
+      487,
+      380
+    ],
+    "stage9_enemies": [
+      455,
+      375
+    ],
+    "stage_lines_white": [
+      0,
+      0
+    ],
+    "stage_lines_green": [
+      320,
+      180
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_9": {
+      "ja": "さいはての大地",
+      "en": "Land's End",
+      "zh": "天涯大地",
+      "ko": "끝없는 대지"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "stage9_shadows",
+          "x": 487,
+          "y": 380,
+          "center": false
+        },
+        {
+          "image": "stage9_enemies",
+          "x": 455,
+          "y": 375,
+          "center": false
+        },
+        {
+          "image": "stage_lines_white",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "stage_lines_green",
+          "x": 320,
+          "y": 180,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_amb_lands_end",
+        "vo_stage_amt",
+        "se_stage_enemies"
+      ]
+    }
+  ]
+}

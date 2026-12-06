@@ -1,0 +1,1653 @@
+fileFormatVersion: 2
+guid: 8076918f0f2514ce9a2bd51654047bf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8023390290629667260
+    second: bubble_sparkles_0
+  - first:
+      213: 4406186425944462468
+    second: bubble_sparkles_1
+  - first:
+      213: 8522898757491596991
+    second: bubble_sparkles_2
+  - first:
+      213: 488402041394693226
+    second: bubble_sparkles_3
+  - first:
+      213: -7017252440390856326
+    second: bubble_sparkles_4
+  - first:
+      213: 7487819498208620881
+    second: bubble_sparkles_5
+  - first:
+      213: -1483795657898891808
+    second: bubble_sparkles_6
+  - first:
+      213: 8632243205685117021
+    second: bubble_sparkles_7
+  - first:
+      213: -1017023408044340168
+    second: bubble_sparkles_8
+  - first:
+      213: 172064257397057293
+    second: bubble_sparkles_9
+  - first:
+      213: -2094847106686369476
+    second: bubble_sparkles_10
+  - first:
+      213: -327993837982422400
+    second: bubble_sparkles_11
+  - first:
+      213: -417305014677595315
+    second: bubble_sparkles_12
+  - first:
+      213: -6509309859043343597
+    second: bubble_sparkles_13
+  - first:
+      213: -2131336657211654299
+    second: bubble_sparkles_14
+  - first:
+      213: 5407226196632031776
+    second: bubble_sparkles_15
+  - first:
+      213: 1116032683865597947
+    second: bubble_sparkles_16
+  - first:
+      213: 4469102326310777449
+    second: bubble_sparkles_17
+  - first:
+      213: 3050006225749734078
+    second: bubble_sparkles_18
+  - first:
+      213: -2811522075524322178
+    second: bubble_sparkles_19
+  - first:
+      213: -6158590718898281237
+    second: bubble_sparkles_20
+  - first:
+      213: -682922500359916181
+    second: bubble_sparkles_21
+  - first:
+      213: 1995717203009724728
+    second: bubble_sparkles_22
+  - first:
+      213: -8503157022141713461
+    second: bubble_sparkles_23
+  - first:
+      213: 2136038168690906711
+    second: bubble_sparkles_24
+  - first:
+      213: -8551433299466051539
+    second: bubble_sparkles_25
+  - first:
+      213: 7076026599928103416
+    second: bubble_sparkles_26
+  - first:
+      213: -9177862248291930050
+    second: bubble_sparkles_27
+  - first:
+      213: -424763852210148520
+    second: bubble_sparkles_28
+  - first:
+      213: 5014158940672029448
+    second: bubble_sparkles_29
+  - first:
+      213: 2927871570391872856
+    second: bubble_sparkles_30
+  - first:
+      213: -1711848433110205949
+    second: bubble_sparkles_31
+  - first:
+      213: 6833709287562175665
+    second: bubble_sparkles_32
+  - first:
+      213: 8186940504769528012
+    second: bubble_sparkles_33
+  - first:
+      213: -3365685503773330166
+    second: bubble_sparkles_34
+  - first:
+      213: 5982840969386125392
+    second: bubble_sparkles_35
+  - first:
+      213: 7837515523865757059
+    second: bubble_sparkles_36
+  - first:
+      213: -6510638524959834468
+    second: bubble_sparkles_37
+  - first:
+      213: 3116207924952491538
+    second: bubble_sparkles_38
+  - first:
+      213: -2961905766920732410
+    second: bubble_sparkles_39
+  - first:
+      213: 5534921544329312326
+    second: bubble_sparkles_40
+  - first:
+      213: -4357459845066551764
+    second: bubble_sparkles_41
+  - first:
+      213: 4742369498707436398
+    second: bubble_sparkles_42
+  - first:
+      213: 3755435015434046746
+    second: bubble_sparkles_43
+  - first:
+      213: -6204068986573764423
+    second: bubble_sparkles_44
+  - first:
+      213: -736613201078495671
+    second: bubble_sparkles_45
+  - first:
+      213: -8190617340509289663
+    second: bubble_sparkles_46
+  - first:
+      213: 167974576559365171
+    second: bubble_sparkles_47
+  - first:
+      213: -1912351317548550403
+    second: bubble_sparkles_48
+  - first:
+      213: 5364089961909068169
+    second: bubble_sparkles_49
+  - first:
+      213: 5370130719892680171
+    second: bubble_sparkles_50
+  - first:
+      213: -4502666103960515851
+    second: bubble_sparkles_51
+  - first:
+      213: -1871897880214764811
+    second: bubble_sparkles_52
+  - first:
+      213: -551784228447740521
+    second: bubble_sparkles_53
+  - first:
+      213: 6416359897885366979
+    second: bubble_sparkles_54
+  - first:
+      213: -1683266827814549538
+    second: bubble_sparkles_55
+  - first:
+      213: -3241949252320019971
+    second: bubble_sparkles_56
+  - first:
+      213: 7056774083321848759
+    second: bubble_sparkles_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bubble_sparkles_0
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 591
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9ac47a5fec85f60800000000000000
+      internalID: 8023390290629667260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_1
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 615
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484519c953be52d30800000000000000
+      internalID: 4406186425944462468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_2
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 607
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe97e0834b674670800000000000000
+      internalID: 8522898757491596991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 565
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6408e8a11727c600800000000000000
+      internalID: 488402041394693226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_4
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 563
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71924f9516bd9e90800000000000000
+      internalID: -7017252440390856326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_5
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 577
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151f7f459241ae760800000000000000
+      internalID: 7487819498208620881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_6
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 546
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e56babe5bf786be0800000000000000
+      internalID: -1483795657898891808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_7
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 541
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5004a1c573ebc770800000000000000
+      internalID: 8632243205685117021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_8
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 540
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c824b499ec2e1f0800000000000000
+      internalID: -1017023408044340168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_9
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 529
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0761bcc78b436200800000000000000
+      internalID: 172064257397057293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_10
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 527
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31443bc7ab9de2e0800000000000000
+      internalID: -2094847106686369476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_11
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 549
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a6a86975bb27bf0800000000000000
+      internalID: -327993837982422400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_12
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 548
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b1725dc4f653af0800000000000000
+      internalID: -417305014677595315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_13
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 521
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31306c6cb294aa5a0800000000000000
+      internalID: -6509309859043343597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_14
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 517
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f71224a98fb62e0800000000000000
+      internalID: -2131336657211654299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_15
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 497
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022507eb3935a0b40800000000000000
+      internalID: 5407226196632031776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_16
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 511
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7e88f10d1fc7f00800000000000000
+      internalID: 1116032683865597947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_17
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 501
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96230a033e0750e30800000000000000
+      internalID: 4469102326310777449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_18
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 502
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2fa80b08cc35a20800000000000000
+      internalID: 3050006225749734078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 515
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c243281977bf8d0800000000000000
+      internalID: -2811522075524322178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_20
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 520
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4ec0bee5a488aa0800000000000000
+      internalID: -6158590718898281237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 484
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65fcecaa95c586f0800000000000000
+      internalID: -682922500359916181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_22
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 461
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831e78de83632bb10800000000000000
+      internalID: 1995717203009724728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_23
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 473
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3ffd17db7bef980800000000000000
+      internalID: -8503157022141713461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_24
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 444
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7565f7fa56bb4ad10800000000000000
+      internalID: 2136038168690906711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_25
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 393
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2021e8b8b4335980800000000000000
+      internalID: -8551433299466051539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 392
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f10ee5c3b8133260800000000000000
+      internalID: 7076026599928103416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_27
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 316
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30771d59eea1a080800000000000000
+      internalID: -9177862248291930050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_28
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 316
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b6693e68fea1af0800000000000000
+      internalID: -424763852210148520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_29
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 289
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803fa1a8dfed59540800000000000000
+      internalID: 5014158940672029448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_30
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 270
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8553c254ea3e1a820800000000000000
+      internalID: 2927871570391872856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_31
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 249
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a382b7bea4e38e0800000000000000
+      internalID: -1711848433110205949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_32
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 251
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46e67f36636de50800000000000000
+      internalID: 6833709287562175665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_33
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 270
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc08b08430bdd9170800000000000000
+      internalID: 8186940504769528012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_34
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 224
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05b8e1dddeaa41d0800000000000000
+      internalID: -3365685503773330166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_35
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 234
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058e9e7c922570350800000000000000
+      internalID: 5982840969386125392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_36
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 225
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385c0a118d274cc60800000000000000
+      internalID: 7837515523865757059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_37
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 221
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ebbc2a1c095a5a0800000000000000
+      internalID: -6510638524959834468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_38
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 228
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216ec0de89efe3b20800000000000000
+      internalID: 3116207924952491538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_39
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 198
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6014288d56235e6d0800000000000000
+      internalID: -2961905766920732410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_40
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 211
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b76db1ddffcc40800000000000000
+      internalID: 5534921544329312326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_41
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 192
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e87c39b513783c0800000000000000
+      internalID: -4357459845066551764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_42
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 178
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63aa14dee740d140800000000000000
+      internalID: 4742369498707436398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_43
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 178
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d8208df3cfd1430800000000000000
+      internalID: 3755435015434046746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_44
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 138
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8c0459028b6e9a0800000000000000
+      internalID: -6204068986573764423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_45
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 140
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9465ad4423607c5f0800000000000000
+      internalID: -736613201078495671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_46
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 121
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1430acface4155e80800000000000000
+      internalID: -8190617340509289663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_47
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 116
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c1e17ccf3c45200800000000000000
+      internalID: 167974576559365171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_48
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 140
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6b4c7db96f575e0800000000000000
+      internalID: -1912351317548550403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_49
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 135
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98124d27663117a40800000000000000
+      internalID: 5364089961909068169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_50
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 98
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedad940079868a40800000000000000
+      internalID: 5370130719892680171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_51
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 95
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5facd3bd8015381c0800000000000000
+      internalID: -4502666103960515851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_52
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 88
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f20ef1bbcea506e0800000000000000
+      internalID: -1871897880214764811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_53
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 97
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d95beea2ba758f0800000000000000
+      internalID: -551784228447740521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_54
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 59
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cad480f45d7b0950800000000000000
+      internalID: 6416359897885366979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_55
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 31
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed74ae90db5d3a8e0800000000000000
+      internalID: -1683266827814549538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_56
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 21
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df93f93e4584203d0800000000000000
+      internalID: -3241949252320019971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bubble_sparkles_57
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 16
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3e490f3a2bee160800000000000000
+      internalID: 7056774083321848759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bubble_sparkles_0: 8023390290629667260
+      bubble_sparkles_1: 4406186425944462468
+      bubble_sparkles_10: -2094847106686369476
+      bubble_sparkles_11: -327993837982422400
+      bubble_sparkles_12: -417305014677595315
+      bubble_sparkles_13: -6509309859043343597
+      bubble_sparkles_14: -2131336657211654299
+      bubble_sparkles_15: 5407226196632031776
+      bubble_sparkles_16: 1116032683865597947
+      bubble_sparkles_17: 4469102326310777449
+      bubble_sparkles_18: 3050006225749734078
+      bubble_sparkles_19: -2811522075524322178
+      bubble_sparkles_2: 8522898757491596991
+      bubble_sparkles_20: -6158590718898281237
+      bubble_sparkles_21: -682922500359916181
+      bubble_sparkles_22: 1995717203009724728
+      bubble_sparkles_23: -8503157022141713461
+      bubble_sparkles_24: 2136038168690906711
+      bubble_sparkles_25: -8551433299466051539
+      bubble_sparkles_26: 7076026599928103416
+      bubble_sparkles_27: -9177862248291930050
+      bubble_sparkles_28: -424763852210148520
+      bubble_sparkles_29: 5014158940672029448
+      bubble_sparkles_3: 488402041394693226
+      bubble_sparkles_30: 2927871570391872856
+      bubble_sparkles_31: -1711848433110205949
+      bubble_sparkles_32: 6833709287562175665
+      bubble_sparkles_33: 8186940504769528012
+      bubble_sparkles_34: -3365685503773330166
+      bubble_sparkles_35: 5982840969386125392
+      bubble_sparkles_36: 7837515523865757059
+      bubble_sparkles_37: -6510638524959834468
+      bubble_sparkles_38: 3116207924952491538
+      bubble_sparkles_39: -2961905766920732410
+      bubble_sparkles_4: -7017252440390856326
+      bubble_sparkles_40: 5534921544329312326
+      bubble_sparkles_41: -4357459845066551764
+      bubble_sparkles_42: 4742369498707436398
+      bubble_sparkles_43: 3755435015434046746
+      bubble_sparkles_44: -6204068986573764423
+      bubble_sparkles_45: -736613201078495671
+      bubble_sparkles_46: -8190617340509289663
+      bubble_sparkles_47: 167974576559365171
+      bubble_sparkles_48: -1912351317548550403
+      bubble_sparkles_49: 5364089961909068169
+      bubble_sparkles_5: 7487819498208620881
+      bubble_sparkles_50: 5370130719892680171
+      bubble_sparkles_51: -4502666103960515851
+      bubble_sparkles_52: -1871897880214764811
+      bubble_sparkles_53: -551784228447740521
+      bubble_sparkles_54: 6416359897885366979
+      bubble_sparkles_55: -1683266827814549538
+      bubble_sparkles_56: -3241949252320019971
+      bubble_sparkles_57: 7056774083321848759
+      bubble_sparkles_6: -1483795657898891808
+      bubble_sparkles_7: 8632243205685117021
+      bubble_sparkles_8: -1017023408044340168
+      bubble_sparkles_9: 172064257397057293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

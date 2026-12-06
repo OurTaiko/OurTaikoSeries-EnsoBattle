@@ -1,0 +1,44 @@
+{
+  "battle_reward_move": {
+    "ja": "必殺技",
+    "en": "Special move",
+    "zh": "必杀技",
+    "ko": "필살기"
+  },
+  "battle_tip_move": {
+    "ja": "曲の【むずかしさをえらぶ】画面の\n【必殺技をえらぶ】で設定しよう!",
+    "en": "Set it in [Choose a special move]\non the [Choose difficulty] screen!",
+    "zh": "在乐曲的【选择难度】画面的\n【选择必杀技】中设置吧!",
+    "ko": "곡의 【난이도 선택】 화면의\n【필살기 선택】에서 설정하자!"
+  },
+  "battle_tip_maou": {
+    "ja": "次のプレイからボス「マオウ」と\nバトルできるよ!",
+    "en": "From your next play you can\nbattle the boss Maou!",
+    "zh": "下次游玩起就能和\n头目「魔王」对战了!",
+    "ko": "다음 플레이부터 보스 「마오우」와\n배틀할 수 있어!"
+  },
+  "battle_stage_11": {
+    "ja": "対決!マオウ",
+    "en": "Showdown! Maou",
+    "zh": "对决!魔王",
+    "ko": "대결! 마오우"
+  },
+  "ai_reward_song": {
+    "ja": "新曲",
+    "en": "New song",
+    "zh": "新曲",
+    "ko": "신곡"
+  },
+  "battle_reward_costume": {
+    "ja": "きせかえ",
+    "en": "Costume",
+    "zh": "服装",
+    "ko": "의상"
+  },
+  "ai_reward_title": {
+    "ja": "称号",
+    "en": "Title",
+    "zh": "称号",
+    "ko": "칭호"
+  }
+}

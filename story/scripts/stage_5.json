@@ -1,0 +1,134 @@
+{
+  "id": "stage_5",
+  "kind": "stage",
+  "title": {
+    "ja": "海辺",
+    "en": "Seaside"
+  },
+  "visual": "pytaiko-green",
+  "stage": 5,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "stage",
+    "stage": 5,
+    "key": "stage5",
+    "from": "stage_rocky_night",
+    "to": "stage_seaside",
+    "ambience": "se_amb_seaside",
+    "title_y": 276,
+    "fill": [
+      219,
+      255,
+      255,
+      255
+    ],
+    "line": [
+      30,
+      140,
+      190,
+      255
+    ],
+    "accent": [
+      181,
+      251,
+      255,
+      255
+    ],
+    "shadow": 0.148
+  },
+  "music": "bgm",
+  "cues": [
+    [
+      200,
+      "se_amb_seaside"
+    ],
+    [
+      222,
+      "vo_stage_amt"
+    ],
+    [
+      237,
+      "se_stage_enemies"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "stage5_shadows": [
+      454,
+      339
+    ],
+    "stage5_enemies": [
+      454,
+      339
+    ],
+    "stage_lines_white": [
+      0,
+      0
+    ],
+    "stage_lines_green": [
+      320,
+      180
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_5": {
+      "ja": "しおさいの海辺",
+      "en": "Seaside of Tidal Breeze",
+      "zh": "潮声海边",
+      "ko": "파도 소리의 해변"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "stage5_shadows",
+          "x": 454,
+          "y": 339,
+          "center": false
+        },
+        {
+          "image": "stage5_enemies",
+          "x": 454,
+          "y": 339,
+          "center": false
+        },
+        {
+          "image": "stage_lines_white",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "stage_lines_green",
+          "x": 320,
+          "y": 180,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_amb_seaside",
+        "vo_stage_amt",
+        "se_stage_enemies"
+      ]
+    }
+  ]
+}

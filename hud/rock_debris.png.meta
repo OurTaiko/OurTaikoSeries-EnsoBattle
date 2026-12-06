@@ -1,0 +1,1185 @@
+fileFormatVersion: 2
+guid: 21b3eb861a2b345c8bf8391df55d2487
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4529481070468015127
+    second: rock_debris_0
+  - first:
+      213: 6686460439781023080
+    second: rock_debris_1
+  - first:
+      213: -1217164326286563534
+    second: rock_debris_2
+  - first:
+      213: 2510081737805193991
+    second: rock_debris_3
+  - first:
+      213: -5782788293040670015
+    second: rock_debris_4
+  - first:
+      213: -5129691091057413867
+    second: rock_debris_5
+  - first:
+      213: -5994057583916887132
+    second: rock_debris_6
+  - first:
+      213: -6633713967887180121
+    second: rock_debris_7
+  - first:
+      213: 2558080082719469662
+    second: rock_debris_8
+  - first:
+      213: 8160236137119359871
+    second: rock_debris_9
+  - first:
+      213: 4542889947437763219
+    second: rock_debris_10
+  - first:
+      213: 1492963460410336406
+    second: rock_debris_11
+  - first:
+      213: 8992672040129957190
+    second: rock_debris_12
+  - first:
+      213: -2717543269614646113
+    second: rock_debris_13
+  - first:
+      213: 1650772205133024376
+    second: rock_debris_14
+  - first:
+      213: -6602582093912397622
+    second: rock_debris_15
+  - first:
+      213: 7620274104997673961
+    second: rock_debris_16
+  - first:
+      213: -4555702378584569774
+    second: rock_debris_17
+  - first:
+      213: -5579475816218252744
+    second: rock_debris_18
+  - first:
+      213: 2092522593290200838
+    second: rock_debris_19
+  - first:
+      213: -8166442861824000637
+    second: rock_debris_20
+  - first:
+      213: 4886172140773416273
+    second: rock_debris_21
+  - first:
+      213: -6150087326874105628
+    second: rock_debris_22
+  - first:
+      213: -2517857994659411547
+    second: rock_debris_23
+  - first:
+      213: 689787762285418981
+    second: rock_debris_24
+  - first:
+      213: -4116985748602671482
+    second: rock_debris_25
+  - first:
+      213: -3081001276770678281
+    second: rock_debris_26
+  - first:
+      213: 6984014468588350426
+    second: rock_debris_27
+  - first:
+      213: 2330961876499055582
+    second: rock_debris_28
+  - first:
+      213: 7545429781922298200
+    second: rock_debris_29
+  - first:
+      213: 2429825833729774193
+    second: rock_debris_30
+  - first:
+      213: -8325341501141148163
+    second: rock_debris_31
+  - first:
+      213: 7528440891287403338
+    second: rock_debris_32
+  - first:
+      213: 7817677355510635747
+    second: rock_debris_33
+  - first:
+      213: 2024598557314648264
+    second: rock_debris_34
+  - first:
+      213: 5197974515046472689
+    second: rock_debris_35
+  - first:
+      213: -1155249078222932098
+    second: rock_debris_36
+  - first:
+      213: 2435068228295970910
+    second: rock_debris_37
+  - first:
+      213: -7305466769158414801
+    second: rock_debris_38
+  - first:
+      213: 5277953502093366225
+    second: rock_debris_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rock_debris_0
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 346
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebd5e1f6fc0421c0800000000000000
+      internalID: -4529481070468015127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 330
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d99d5f7541bcc50800000000000000
+      internalID: 6686460439781023080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_2
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 335
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237696a7e73cb1fe0800000000000000
+      internalID: -1217164326286563534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 284
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703e213aa0a95d220800000000000000
+      internalID: 2510081737805193991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 293
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caf50e9fa86fbfa0800000000000000
+      internalID: -5782788293040670015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 280
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5117906812dafc8b0800000000000000
+      internalID: -5129691091057413867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 278
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3d563a264d0dca0800000000000000
+      internalID: -5994057583916887132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 247
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae998a0b4050f3a0800000000000000
+      internalID: -6633713967887180121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_8
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 251
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50fe7d2840208320800000000000000
+      internalID: 2558080082719469662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 220
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f732e4c288bfe3170800000000000000
+      internalID: 8160236137119359871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_10
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 216
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a88b286569b0f30800000000000000
+      internalID: 4542889947437763219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 217
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69465607b5218b410800000000000000
+      internalID: 1492963460410336406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_12
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d888543936ccc70800000000000000
+      internalID: 8992672040129957190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_13
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 214
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c8dd06bc8594ad0800000000000000
+      internalID: -2717543269614646113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_14
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 212
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cca0c0398b8e610800000000000000
+      internalID: 1650772205133024376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_15
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 192
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac82ffb419aee54a0800000000000000
+      internalID: -6602582093912397622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_16
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 191
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb7e7face6a0c960800000000000000
+      internalID: 7620274104997673961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_17
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 190
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2588016e2d4e6c0c0800000000000000
+      internalID: -4555702378584569774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_18
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 186
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aad657e48b192b0800000000000000
+      internalID: -5579475816218252744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_19
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 175
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607aa8146322a0d10800000000000000
+      internalID: 2092522593290200838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_20
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 177
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38db47e1c77faae80800000000000000
+      internalID: -8166442861824000637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 156
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d953a8cab2fc340800000000000000
+      internalID: 4886172140773416273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 163
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e88908292086aaa0800000000000000
+      internalID: -6150087326874105628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_23
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 135
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9c2797e75ce0dd0800000000000000
+      internalID: -2517857994659411547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_24
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 147
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e91f6da05e929900800000000000000
+      internalID: 689787762285418981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_25
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 151
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e213d36478dd6c0800000000000000
+      internalID: -4116985748602671482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_26
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 147
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f90f81a9a51e35d0800000000000000
+      internalID: -3081001276770678281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_27
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 130
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adba56208243ce060800000000000000
+      internalID: 6984014468588350426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_28
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed344b90a7d395020800000000000000
+      internalID: 2330961876499055582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_29
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 107
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859b125c860c6b860800000000000000
+      internalID: 7545429781922298200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_30
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172d785d8b978b120800000000000000
+      internalID: 2429825833729774193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_31
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 79
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd1aa6a302767c80800000000000000
+      internalID: -8325341501141148163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_32
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bf5bd6a156a7860800000000000000
+      internalID: 7528440891287403338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_33
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 82
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec93df8228fd7c60800000000000000
+      internalID: 7817677355510635747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_34
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8028d39a1d81c10800000000000000
+      internalID: 2024598557314648264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_35
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbd0e8084ae22840800000000000000
+      internalID: 5197974515046472689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_36
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 49
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77bc69851bb7ffe0800000000000000
+      internalID: -1155249078222932098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_37
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 14
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50db6fe6a91bc120800000000000000
+      internalID: 2435068228295970910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_38
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 34
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e54e1fda4cd9a90800000000000000
+      internalID: -7305466769158414801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_debris_39
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 38
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3dd411fbe0f3940800000000000000
+      internalID: 5277953502093366225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rock_debris_0: -4529481070468015127
+      rock_debris_1: 6686460439781023080
+      rock_debris_10: 4542889947437763219
+      rock_debris_11: 1492963460410336406
+      rock_debris_12: 8992672040129957190
+      rock_debris_13: -2717543269614646113
+      rock_debris_14: 1650772205133024376
+      rock_debris_15: -6602582093912397622
+      rock_debris_16: 7620274104997673961
+      rock_debris_17: -4555702378584569774
+      rock_debris_18: -5579475816218252744
+      rock_debris_19: 2092522593290200838
+      rock_debris_2: -1217164326286563534
+      rock_debris_20: -8166442861824000637
+      rock_debris_21: 4886172140773416273
+      rock_debris_22: -6150087326874105628
+      rock_debris_23: -2517857994659411547
+      rock_debris_24: 689787762285418981
+      rock_debris_25: -4116985748602671482
+      rock_debris_26: -3081001276770678281
+      rock_debris_27: 6984014468588350426
+      rock_debris_28: 2330961876499055582
+      rock_debris_29: 7545429781922298200
+      rock_debris_3: 2510081737805193991
+      rock_debris_30: 2429825833729774193
+      rock_debris_31: -8325341501141148163
+      rock_debris_32: 7528440891287403338
+      rock_debris_33: 7817677355510635747
+      rock_debris_34: 2024598557314648264
+      rock_debris_35: 5197974515046472689
+      rock_debris_36: -1155249078222932098
+      rock_debris_37: 2435068228295970910
+      rock_debris_38: -7305466769158414801
+      rock_debris_39: 5277953502093366225
+      rock_debris_4: -5782788293040670015
+      rock_debris_5: -5129691091057413867
+      rock_debris_6: -5994057583916887132
+      rock_debris_7: -6633713967887180121
+      rock_debris_8: 2558080082719469662
+      rock_debris_9: 8160236137119359871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

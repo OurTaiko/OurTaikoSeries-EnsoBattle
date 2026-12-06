@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: bab3e67de49aa4ff1a27602f1e838bb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 420235011913991508
+    second: boss_hit_spark_0
+  - first:
+      213: -4196277554729427833
+    second: boss_hit_spark_1
+  - first:
+      213: -8545348765976820844
+    second: boss_hit_spark_2
+  - first:
+      213: -6931820207464838139
+    second: boss_hit_spark_3
+  - first:
+      213: -1974789420364337885
+    second: boss_hit_spark_4
+  - first:
+      213: -7422980059993287937
+    second: boss_hit_spark_5
+  - first:
+      213: -9003596765072248740
+    second: boss_hit_spark_6
+  - first:
+      213: -1217638105884004896
+    second: boss_hit_spark_7
+  - first:
+      213: -5695205159960728098
+    second: boss_hit_spark_8
+  - first:
+      213: -4857552707582116335
+    second: boss_hit_spark_9
+  - first:
+      213: 8986305995796607941
+    second: boss_hit_spark_10
+  - first:
+      213: 2653679553964873465
+    second: boss_hit_spark_11
+  - first:
+      213: -1050749881502587153
+    second: boss_hit_spark_12
+  - first:
+      213: -7880478116178333058
+    second: boss_hit_spark_13
+  - first:
+      213: -6788672142656808787
+    second: boss_hit_spark_14
+  - first:
+      213: -2893793326903183904
+    second: boss_hit_spark_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_hit_spark_0
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 20
+        width: 170
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455c05f4489f4d500800000000000000
+      internalID: 420235011913991508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_1
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 153
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c586bfbc3d3c5c0800000000000000
+      internalID: -4196277554729427833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_2
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 131
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49301229292d86980800000000000000
+      internalID: -8545348765976820844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_3
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 150
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c0f276f3a3dcf90800000000000000
+      internalID: -6931820207464838139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_4
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 136
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32debfc2c732894e0800000000000000
+      internalID: -1974789420364337885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 14
+        width: 147
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2da4dc6f64cf890800000000000000
+      internalID: -7422980059993287937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 9
+        width: 158
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50330df17ccc0380800000000000000
+      internalID: -9003596765072248740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_7
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 95
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ededc118941a1fe0800000000000000
+      internalID: -1217638105884004896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 113
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edda19dd41196f0b0800000000000000
+      internalID: -5695205159960728098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_9
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 67
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11eb4d28c81869cb0800000000000000
+      internalID: -4857552707582116335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_10
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 29
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c37b6211b5c5bc70800000000000000
+      internalID: 8986305995796607941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_11
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 22
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61bc99e73c3d420800000000000000
+      internalID: 2653679553964873465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_12
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 6
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe62145cc8cfa61f0800000000000000
+      internalID: -1050749881502587153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_13
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 22
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7273f8e7eae2a290800000000000000
+      internalID: -7880478116178333058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_14
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 2
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8d95877aac9c1a0800000000000000
+      internalID: -6788672142656808787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_hit_spark_15
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e53a881d4e27d7d0800000000000000
+      internalID: -2893793326903183904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_hit_spark_0: 420235011913991508
+      boss_hit_spark_1: -4196277554729427833
+      boss_hit_spark_10: 8986305995796607941
+      boss_hit_spark_11: 2653679553964873465
+      boss_hit_spark_12: -1050749881502587153
+      boss_hit_spark_13: -7880478116178333058
+      boss_hit_spark_14: -6788672142656808787
+      boss_hit_spark_15: -2893793326903183904
+      boss_hit_spark_2: -8545348765976820844
+      boss_hit_spark_3: -6931820207464838139
+      boss_hit_spark_4: -1974789420364337885
+      boss_hit_spark_5: -7422980059993287937
+      boss_hit_spark_6: -9003596765072248740
+      boss_hit_spark_7: -1217638105884004896
+      boss_hit_spark_8: -5695205159960728098
+      boss_hit_spark_9: -4857552707582116335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

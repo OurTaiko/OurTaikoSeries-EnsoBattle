@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 224361ec88f884c4883f5a36c89147b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -599841209536013514
+    second: scylla_ink_skull_drops_0
+  - first:
+      213: 8612227861368553665
+    second: scylla_ink_skull_drops_1
+  - first:
+      213: -6785688587076983787
+    second: scylla_ink_skull_drops_2
+  - first:
+      213: 4689589345999656948
+    second: scylla_ink_skull_drops_3
+  - first:
+      213: 140132559049046611
+    second: scylla_ink_skull_drops_4
+  - first:
+      213: -6876816678136597808
+    second: scylla_ink_skull_drops_5
+  - first:
+      213: 4610759681261458617
+    second: scylla_ink_skull_drops_6
+  - first:
+      213: -8315854692361644450
+    second: scylla_ink_skull_drops_7
+  - first:
+      213: -465711731393063479
+    second: scylla_ink_skull_drops_8
+  - first:
+      213: 1774286142385156386
+    second: scylla_ink_skull_drops_9
+  - first:
+      213: 1877148563025714183
+    second: scylla_ink_skull_drops_10
+  - first:
+      213: -870706776640853541
+    second: scylla_ink_skull_drops_11
+  - first:
+      213: -7158679827961718271
+    second: scylla_ink_skull_drops_12
+  - first:
+      213: 804833570984593684
+    second: scylla_ink_skull_drops_13
+  - first:
+      213: 4287402528693507405
+    second: scylla_ink_skull_drops_14
+  - first:
+      213: -1093576544905789821
+    second: scylla_ink_skull_drops_15
+  - first:
+      213: -3504146630984828786
+    second: scylla_ink_skull_drops_16
+  - first:
+      213: -2126923162888009403
+    second: scylla_ink_skull_drops_17
+  - first:
+      213: 5995214202527358709
+    second: scylla_ink_skull_drops_18
+  - first:
+      213: 2885409152402387007
+    second: scylla_ink_skull_drops_19
+  - first:
+      213: -5722055956744386787
+    second: scylla_ink_skull_drops_20
+  - first:
+      213: 3286690517287428569
+    second: scylla_ink_skull_drops_21
+  - first:
+      213: -7377903664979217097
+    second: scylla_ink_skull_drops_22
+  - first:
+      213: 41419043862998632
+    second: scylla_ink_skull_drops_23
+  - first:
+      213: -4294789114163632981
+    second: scylla_ink_skull_drops_24
+  - first:
+      213: -7542538426365790713
+    second: scylla_ink_skull_drops_25
+  - first:
+      213: 3611486144306062509
+    second: scylla_ink_skull_drops_26
+  - first:
+      213: 7510378555153127780
+    second: scylla_ink_skull_drops_27
+  - first:
+      213: -7094192208246878004
+    second: scylla_ink_skull_drops_28
+  - first:
+      213: 6843248908675195473
+    second: scylla_ink_skull_drops_29
+  - first:
+      213: 1319848524673649379
+    second: scylla_ink_skull_drops_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_0
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 429
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b17f7199feca7f0800000000000000
+      internalID: -599841209536013514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 443
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c048914c97c48770800000000000000
+      internalID: 8612227861368553665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 432
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514aad2ae2464d1a0800000000000000
+      internalID: -6785688587076983787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f714c6e9a4c41140800000000000000
+      internalID: 4689589345999656948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_4
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 442
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab59be1d9d1f100800000000000000
+      internalID: 140132559049046611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_5
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 443
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2bf2a8aa3a090a0800000000000000
+      internalID: -6876816678136597808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_6
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 433
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b458425085bcff30800000000000000
+      internalID: 4610759681261458617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 407
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56d4027736289c80800000000000000
+      internalID: -8315854692361644450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_8
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 416
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c59592d5a57989f0800000000000000
+      internalID: -465711731393063479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 348
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221f3ce88d78f9810800000000000000
+      internalID: 1774286142385156386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 344
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c58c92ca8fc0a10800000000000000
+      internalID: 1877148563025714183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 333
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9ebc2ccc0aae3f0800000000000000
+      internalID: -870706776640853541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_12
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 342
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a5691ff9247ac90800000000000000
+      internalID: -7158679827961718271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_13
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 342
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41988dd5ed75b2b00800000000000000
+      internalID: 804833570984593684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_14
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 335
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4553eb52e9ef7b30800000000000000
+      internalID: 4287402528693507405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_15
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 341
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ef03a2de5d2d0f0800000000000000
+      internalID: -1093576544905789821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_16
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 324
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8874437435ce5fc0800000000000000
+      internalID: -3504146630984828786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 253
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549828bf6a6ab72e0800000000000000
+      internalID: -2126923162888009403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_18
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 240
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe150e9d87433350800000000000000
+      internalID: 5995214202527358709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_19
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 238
+        width: 77
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30fa9826580b0820800000000000000
+      internalID: 2885409152402387007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_20
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 231
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17c7519c6c2790b0800000000000000
+      internalID: -5722055956744386787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_21
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 208
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1ef81ac9bac9d20800000000000000
+      internalID: 3286690517287428569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_22
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7357cddd4bb6c9990800000000000000
+      internalID: -7377903664979217097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_23
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 174
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ee364a666239000800000000000000
+      internalID: 41419043862998632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_24
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 103
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4ef013e08d564c0800000000000000
+      internalID: -4294789114163632981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_25
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 141
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706bbb76345835790800000000000000
+      internalID: -7542538426365790713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_26
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 122
+        width: 98
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4ab9683839e1230800000000000000
+      internalID: 3611486144306062509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_27
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 119
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4691d9411893a3860800000000000000
+      internalID: 7510378555153127780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_28
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 72
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0d913f5cd5c8d90800000000000000
+      internalID: -7094192208246878004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_29
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 22
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1522a2710aa18fe50800000000000000
+      internalID: 6843248908675195473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scylla_ink_skull_drops_30
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 18
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea0f768d3b015210800000000000000
+      internalID: 1319848524673649379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scylla_ink_skull_drops_0: -599841209536013514
+      scylla_ink_skull_drops_1: 8612227861368553665
+      scylla_ink_skull_drops_10: 1877148563025714183
+      scylla_ink_skull_drops_11: -870706776640853541
+      scylla_ink_skull_drops_12: -7158679827961718271
+      scylla_ink_skull_drops_13: 804833570984593684
+      scylla_ink_skull_drops_14: 4287402528693507405
+      scylla_ink_skull_drops_15: -1093576544905789821
+      scylla_ink_skull_drops_16: -3504146630984828786
+      scylla_ink_skull_drops_17: -2126923162888009403
+      scylla_ink_skull_drops_18: 5995214202527358709
+      scylla_ink_skull_drops_19: 2885409152402387007
+      scylla_ink_skull_drops_2: -6785688587076983787
+      scylla_ink_skull_drops_20: -5722055956744386787
+      scylla_ink_skull_drops_21: 3286690517287428569
+      scylla_ink_skull_drops_22: -7377903664979217097
+      scylla_ink_skull_drops_23: 41419043862998632
+      scylla_ink_skull_drops_24: -4294789114163632981
+      scylla_ink_skull_drops_25: -7542538426365790713
+      scylla_ink_skull_drops_26: 3611486144306062509
+      scylla_ink_skull_drops_27: 7510378555153127780
+      scylla_ink_skull_drops_28: -7094192208246878004
+      scylla_ink_skull_drops_29: 6843248908675195473
+      scylla_ink_skull_drops_3: 4689589345999656948
+      scylla_ink_skull_drops_30: 1319848524673649379
+      scylla_ink_skull_drops_4: 140132559049046611
+      scylla_ink_skull_drops_5: -6876816678136597808
+      scylla_ink_skull_drops_6: 4610759681261458617
+      scylla_ink_skull_drops_7: -8315854692361644450
+      scylla_ink_skull_drops_8: -465711731393063479
+      scylla_ink_skull_drops_9: 1774286142385156386
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

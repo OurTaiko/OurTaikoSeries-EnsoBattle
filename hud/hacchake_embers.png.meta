@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: e383061140537485fa2bb131ac068c3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 274076346114946991
+    second: hacchake_embers_0
+  - first:
+      213: -5491350261372781651
+    second: hacchake_embers_1
+  - first:
+      213: -4234314884768789088
+    second: hacchake_embers_2
+  - first:
+      213: -8838650161439737794
+    second: hacchake_embers_3
+  - first:
+      213: -6650924963772117590
+    second: hacchake_embers_4
+  - first:
+      213: -5686957720109646814
+    second: hacchake_embers_5
+  - first:
+      213: 5804101550736972078
+    second: hacchake_embers_6
+  - first:
+      213: -9085080684817763626
+    second: hacchake_embers_7
+  - first:
+      213: 9065834290124134110
+    second: hacchake_embers_8
+  - first:
+      213: -8650243144218373382
+    second: hacchake_embers_9
+  - first:
+      213: 6017492629476769958
+    second: hacchake_embers_10
+  - first:
+      213: -2716387837951557603
+    second: hacchake_embers_11
+  - first:
+      213: -6127166521832813394
+    second: hacchake_embers_12
+  - first:
+      213: 4847793995135596484
+    second: hacchake_embers_13
+  - first:
+      213: 3052582790309769996
+    second: hacchake_embers_14
+  - first:
+      213: 731367056660745438
+    second: hacchake_embers_15
+  - first:
+      213: 7236475739630602492
+    second: hacchake_embers_16
+  - first:
+      213: -1178398784422984298
+    second: hacchake_embers_17
+  - first:
+      213: -8260464621565765463
+    second: hacchake_embers_18
+  - first:
+      213: 1205549638655523208
+    second: hacchake_embers_19
+  - first:
+      213: -4918735472196444293
+    second: hacchake_embers_20
+  - first:
+      213: 1146231495115732673
+    second: hacchake_embers_21
+  - first:
+      213: 1903751772272280453
+    second: hacchake_embers_22
+  - first:
+      213: -3319287247155712770
+    second: hacchake_embers_23
+  - first:
+      213: -5015483916698219480
+    second: hacchake_embers_24
+  - first:
+      213: 4190186686778929896
+    second: hacchake_embers_25
+  - first:
+      213: -5488349886671048885
+    second: hacchake_embers_26
+  - first:
+      213: 4657763159351641951
+    second: hacchake_embers_27
+  - first:
+      213: 1701952761043138844
+    second: hacchake_embers_28
+  - first:
+      213: 4507411218843429269
+    second: hacchake_embers_29
+  - first:
+      213: -2330415463912242813
+    second: hacchake_embers_30
+  - first:
+      213: 2441602410218940898
+    second: hacchake_embers_31
+  - first:
+      213: 4310613676350721150
+    second: hacchake_embers_32
+  - first:
+      213: 568113172311694337
+    second: hacchake_embers_33
+  - first:
+      213: 714180684712726612
+    second: hacchake_embers_34
+  - first:
+      213: -6854699897307406403
+    second: hacchake_embers_35
+  - first:
+      213: -9179009897778236485
+    second: hacchake_embers_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hacchake_embers_0
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 320
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7b4831cf6bdc300800000000000000
+      internalID: 274076346114946991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_1
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 312
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab70ad180ecac3b0800000000000000
+      internalID: -5491350261372781651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_2
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 274
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad0532fb01bc35c0800000000000000
+      internalID: -4234314884768789088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 275
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387f61e18ec65580800000000000000
+      internalID: -8838650161439737794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_4
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 294
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadc59acbfa23b3a0800000000000000
+      internalID: -6650924963772117590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_5
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 281
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cf238951ed311b0800000000000000
+      internalID: -5686957720109646814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_6
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 251
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2998f3eb9f4c8050800000000000000
+      internalID: 5804101550736972078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_7
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 262
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2bca1804f4be180800000000000000
+      internalID: -9085080684817763626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_8
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 262
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed69767014050dd70800000000000000
+      internalID: 9065834290124134110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_9
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 239
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af21b18f0b924f780800000000000000
+      internalID: -8650243144218373382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_10
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 250
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a08e7a1aad628350800000000000000
+      internalID: 6017492629476769958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_11
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 247
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c4b647a37d4ad0800000000000000
+      internalID: -2716387837951557603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_12
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 246
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac4d72f28ee7faa0800000000000000
+      internalID: -6127166521832813394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 212
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7345034f2d64340800000000000000
+      internalID: 4847793995135596484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_14
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 234
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0372efdfd3fc5a20800000000000000
+      internalID: 3052582790309769996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_15
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 219
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edccfac8676562a00800000000000000
+      internalID: 731367056660745438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_16
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 223
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf80a6e38502d6460800000000000000
+      internalID: 7236475739630602492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_17
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 219
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69547ba8c8c75afe0800000000000000
+      internalID: -1178398784422984298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_18
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 213
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a814e7413fec5d80800000000000000
+      internalID: -8260464621565765463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_19
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 205
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889b9235209fab010800000000000000
+      internalID: 1205549638655523208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_20
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 176
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f1e9b06242dbbb0800000000000000
+      internalID: -4918735472196444293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_21
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 162
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6fcb8c87b38ef00800000000000000
+      internalID: 1146231495115732673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_22
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 181
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5834fce762c7b6a10800000000000000
+      internalID: 1903751772272280453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_23
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 167
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcacc5c5d58fe1d0800000000000000
+      internalID: -3319287247155712770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_24
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 157
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c848073fb656ab0800000000000000
+      internalID: -5015483916698219480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_25
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 116
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e277005798862a30800000000000000
+      internalID: 4190186686778929896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_26
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 113
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4faae94bd675d3b0800000000000000
+      internalID: -5488349886671048885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_27
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 116
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f574e016ae2b3a040800000000000000
+      internalID: 4657763159351641951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_28
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 105
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19b872d40d8e9710800000000000000
+      internalID: 1701952761043138844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_29
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 122
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599e5cb4f9a8d8e30800000000000000
+      internalID: 4507411218843429269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_30
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 74
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3810f6e8b73b8afd0800000000000000
+      internalID: -2330415463912242813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_31
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 96
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e966d7b47052e120800000000000000
+      internalID: 2441602410218940898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_32
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 89
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c43decc4062db30800000000000000
+      internalID: 4310613676350721150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_33
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 52
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cdbd39be752e700800000000000000
+      internalID: 568113172311694337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_34
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 39
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4505fb18c8749e900800000000000000
+      internalID: 714180684712726612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_35
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 40
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfd51bd2c63fd0a0800000000000000
+      internalID: -6854699897307406403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hacchake_embers_36
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb33225612b9d9080800000000000000
+      internalID: -9179009897778236485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hacchake_embers_0: 274076346114946991
+      hacchake_embers_1: -5491350261372781651
+      hacchake_embers_10: 6017492629476769958
+      hacchake_embers_11: -2716387837951557603
+      hacchake_embers_12: -6127166521832813394
+      hacchake_embers_13: 4847793995135596484
+      hacchake_embers_14: 3052582790309769996
+      hacchake_embers_15: 731367056660745438
+      hacchake_embers_16: 7236475739630602492
+      hacchake_embers_17: -1178398784422984298
+      hacchake_embers_18: -8260464621565765463
+      hacchake_embers_19: 1205549638655523208
+      hacchake_embers_2: -4234314884768789088
+      hacchake_embers_20: -4918735472196444293
+      hacchake_embers_21: 1146231495115732673
+      hacchake_embers_22: 1903751772272280453
+      hacchake_embers_23: -3319287247155712770
+      hacchake_embers_24: -5015483916698219480
+      hacchake_embers_25: 4190186686778929896
+      hacchake_embers_26: -5488349886671048885
+      hacchake_embers_27: 4657763159351641951
+      hacchake_embers_28: 1701952761043138844
+      hacchake_embers_29: 4507411218843429269
+      hacchake_embers_3: -8838650161439737794
+      hacchake_embers_30: -2330415463912242813
+      hacchake_embers_31: 2441602410218940898
+      hacchake_embers_32: 4310613676350721150
+      hacchake_embers_33: 568113172311694337
+      hacchake_embers_34: 714180684712726612
+      hacchake_embers_35: -6854699897307406403
+      hacchake_embers_36: -9179009897778236485
+      hacchake_embers_4: -6650924963772117590
+      hacchake_embers_5: -5686957720109646814
+      hacchake_embers_6: 5804101550736972078
+      hacchake_embers_7: -9085080684817763626
+      hacchake_embers_8: 9065834290124134110
+      hacchake_embers_9: -8650243144218373382
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

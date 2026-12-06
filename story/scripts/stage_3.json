@@ -1,0 +1,156 @@
+{
+  "id": "stage_3",
+  "kind": "stage",
+  "title": {
+    "ja": "岩山",
+    "en": "Rocky Mountains"
+  },
+  "visual": "pytaiko-green",
+  "stage": 3,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "stage",
+    "stage": 3,
+    "key": "stage3",
+    "from": "stage_forest",
+    "to": "stage_rocky",
+    "ambience": "se_amb_rocky",
+    "title_y": 296,
+    "fill": [
+      255,
+      215,
+      40,
+      255
+    ],
+    "line": [
+      200,
+      70,
+      0,
+      255
+    ],
+    "accent": [
+      248,
+      252,
+      35,
+      255
+    ],
+    "shadow": 0.301,
+    "haze": "stage3_haze",
+    "glow": "stage3_title_glow"
+  },
+  "music": "bgm",
+  "cues": [
+    [
+      200,
+      "se_amb_rocky"
+    ],
+    [
+      222,
+      "vo_stage_amt"
+    ],
+    [
+      237,
+      "se_stage_enemies"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "stage3_haze": [
+      280,
+      158
+    ],
+    "stage3_shadows": [
+      705,
+      380
+    ],
+    "stage3_enemies": [
+      705,
+      380
+    ],
+    "stage3_title_glow": [
+      23,
+      253
+    ],
+    "stage_lines_white": [
+      0,
+      0
+    ],
+    "stage_lines_green": [
+      320,
+      180
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_3": {
+      "ja": "ゆうやけの岩山",
+      "en": "Sunset Rocky Mountain",
+      "zh": "夕阳岩山",
+      "ko": "노을의 바위산"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "stage3_haze",
+          "x": 280,
+          "y": 158,
+          "center": false
+        },
+        {
+          "image": "stage3_shadows",
+          "x": 705,
+          "y": 380,
+          "center": false
+        },
+        {
+          "image": "stage3_enemies",
+          "x": 705,
+          "y": 380,
+          "center": false
+        },
+        {
+          "image": "stage3_title_glow",
+          "x": 23,
+          "y": 253,
+          "center": false
+        },
+        {
+          "image": "stage_lines_white",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "stage_lines_green",
+          "x": 320,
+          "y": 180,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_amb_rocky",
+        "vo_stage_amt",
+        "se_stage_enemies"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "boss_11",
+  "kind": "boss",
+  "title": {
+    "ja": "マオウ",
+    "en": "Maou"
+  },
+  "visual": "pytaiko-green",
+  "stage": 11,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "boss",
+    "stage": 11,
+    "throne": "maou_throne",
+    "entry": "maou",
+    "rest": [
+      -211,
+      -263
+    ],
+    "hold": 260,
+    "headline": {
+      "ja": "マオウがあらわれた!",
+      "en": "Maou appears!"
+    },
+    "name": {
+      "ja": "マオウ",
+      "en": "Maou"
+    },
+    "plate": "maou_plate"
+  },
+  "music": "bgm_boss",
+  "quake": [
+    140,
+    202,
+    12
+  ],
+  "cues": [
+    [
+      140,
+      "se_maou_quake"
+    ],
+    [
+      189,
+      "se_maou_appear"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "maou_throne": [
+      0,
+      0
+    ],
+    "boss_vignette": [
+      0,
+      0
+    ],
+    "boss_lines": [
+      0,
+      0
+    ],
+    "boss_title_band": [
+      0,
+      0
+    ],
+    "boss_title_line": [
+      0,
+      0
+    ],
+    "maou_plate": [
+      441,
+      336
+    ],
+    "maou_plate_glow": [
+      420,
+      315
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_11": {
+      "ja": "対決!マオウ",
+      "en": "Showdown! Maou",
+      "zh": "对决!魔王",
+      "ko": "대결! 마오우"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "maou_throne",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_vignette",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_lines",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_band",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_line",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "maou_plate",
+          "x": 441,
+          "y": 336,
+          "center": false
+        },
+        {
+          "image": "maou_plate_glow",
+          "x": 420,
+          "y": 315,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_maou_quake",
+        "se_maou_appear"
+      ]
+    }
+  ]
+}

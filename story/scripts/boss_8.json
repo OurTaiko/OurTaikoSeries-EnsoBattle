@@ -1,0 +1,160 @@
+{
+  "id": "boss_8",
+  "kind": "boss",
+  "title": {
+    "ja": "フェニックス",
+    "en": "Phoenix"
+  },
+  "visual": "pytaiko-green",
+  "stage": 8,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "boss",
+    "stage": 8,
+    "from": "stage_volcano",
+    "to": "stage_lava",
+    "entry": "drop",
+    "rest": [
+      -17,
+      -24
+    ],
+    "name": {
+      "ja": "フェニックス",
+      "en": "Phoenix"
+    },
+    "emblem": "boss_emblem_volcano",
+    "fill": [
+      255,
+      236,
+      220,
+      255
+    ],
+    "glow": [
+      225,
+      50,
+      40,
+      255
+    ],
+    "sub_fill": [
+      245,
+      175,
+      175,
+      255
+    ]
+  },
+  "music": "bgm_boss",
+  "cues": [
+    [
+      120,
+      "se_boss_fall"
+    ],
+    [
+      138,
+      "se_boss_land"
+    ],
+    [
+      187,
+      "se_boss_title"
+    ],
+    [
+      187,
+      "vo_boss_amt"
+    ],
+    [
+      240,
+      "se_boss_subtitle"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "boss_vignette": [
+      0,
+      0
+    ],
+    "boss_lines": [
+      0,
+      0
+    ],
+    "boss_title_band": [
+      0,
+      0
+    ],
+    "boss_title_line": [
+      0,
+      0
+    ],
+    "boss_emblem_volcano": [
+      0,
+      0
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_8": {
+      "ja": "火山の結界",
+      "en": "Volcano Barrier",
+      "zh": "火山结界",
+      "ko": "화산의 결계"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "boss_vignette",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_lines",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_band",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_line",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_emblem_volcano",
+          "x": 0,
+          "y": 0,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_boss_fall",
+        "se_boss_land",
+        "se_boss_title",
+        "vo_boss_amt",
+        "se_boss_subtitle"
+      ]
+    }
+  ]
+}

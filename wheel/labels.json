@@ -1,0 +1,32 @@
+{
+  "diff_tower_easy": {
+    "ja": "かんたん",
+    "en": "Easy",
+    "zh": "简单",
+    "ko": "쉬움"
+  },
+  "diff_tower_normal": {
+    "ja": "ふつう",
+    "en": "Normal",
+    "zh": "普通",
+    "ko": "보통"
+  },
+  "diff_tower_hard": {
+    "ja": "むずかしい",
+    "en": "Hard",
+    "zh": "困难",
+    "ko": "어려움"
+  },
+  "diff_tower_oni": {
+    "ja": "おに",
+    "en": "Oni",
+    "zh": "魔王",
+    "ko": "귀신"
+  },
+  "diff_tower_ura": {
+    "ja": "おに",
+    "en": "Ura",
+    "zh": "里魔王",
+    "ko": "우라"
+  }
+}

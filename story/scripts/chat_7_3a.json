@@ -1,0 +1,581 @@
+{
+  "id": "chat_7_3a",
+  "kind": "chat",
+  "title": {
+    "ja": "chat_7_3a",
+    "en": "chat_7_3a"
+  },
+  "visual": "pytaiko-green",
+  "stage": 7,
+  "node": 3,
+  "half": "first",
+  "nextBond": 46,
+  "epilogue": false,
+  "scene": {
+    "kind": "chat",
+    "stage": 7,
+    "node": 3,
+    "half": "first",
+    "next_bond": 46,
+    "lines": [
+      {
+        "right": "phoenix",
+        "left": "angry",
+        "bubble": "shout_r",
+        "se": "roar",
+        "text": {
+          "ja": "ギャオーーーーーン!",
+          "en": "Gyaoooooon!"
+        }
+      },
+      {
+        "right": "katsu",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "まずい…\nこの火山のヌシがお怒りのようだ…",
+          "en": "This is bad...\nThe lord of this volcano is angry..."
+        }
+      },
+      {
+        "left": "normal",
+        "bubble": "cloud",
+        "se": "norm",
+        "text": {
+          "ja": "戦うのカッ!?\nすごく強そうだドン…!!",
+          "en": "Do we fight it, ka!?\nIt looks really strong, don...!!"
+        }
+      },
+      {
+        "right": "sword",
+        "bubble": "burst_r",
+        "se": "norm",
+        "text": {
+          "ja": "覚悟はできているわ…!!",
+          "en": "I'm ready for this...!!"
+        }
+      },
+      {
+        "right": "katsu",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "いや、ここは我にまかせよ…\nオマエ達は、竜王のもとに急げ…",
+          "en": "No, leave this to me...\nYou two, hurry to the Dragon King..."
+        }
+      },
+      {
+        "right": "sword",
+        "bubble": "wide_r",
+        "se": "norm",
+        "text": {
+          "ja": "そんな…!\n一緒に戦いましょう!!",
+          "en": "No...!\nLet's fight together!!"
+        }
+      },
+      {
+        "right": "katsu",
+        "bubble": "wide_r",
+        "se": "norm",
+        "text": {
+          "ja": "ヤツは強い…\nここで我がおさえる…",
+          "en": "It is strong...\nI will hold it here..."
+        }
+      },
+      {
+        "left": "angry",
+        "bubble": "burst",
+        "se": "surprise1",
+        "text": {
+          "ja": "とか言っている間に、\nおそってきたドンギャーー!!",
+          "en": "While we were talking,\nit attacked, dongyaaah!!"
+        }
+      }
+    ]
+  },
+  "music": "bgm",
+  "nodeTitles": [
+    {
+      "ja": "7-1"
+    },
+    {
+      "ja": "7-2"
+    },
+    {
+      "ja": "7-3"
+    },
+    {
+      "ja": "7-4"
+    },
+    {
+      "ja": "7-5"
+    }
+  ],
+  "route": {
+    "path": "route_path",
+    "marker": "route_marker",
+    "islands": "route_islands_7",
+    "islandsTop": "route_islands_top_7",
+    "barrier": true,
+    "markerX": [
+      -165,
+      191.5,
+      373.5,
+      550.5,
+      732.5,
+      904.4
+    ],
+    "streakX": [
+      -418.5,
+      -228.5,
+      6.5,
+      174.5,
+      238.5,
+      284.5
+    ],
+    "streakScale": [
+      1,
+      1,
+      1,
+      1,
+      1.246,
+      1.627
+    ],
+    "ringX": [
+      198.4,
+      380.4,
+      561.4,
+      738.4,
+      919.4
+    ],
+    "titleX": [
+      199.4,
+      380.1,
+      560.8,
+      741.5,
+      922.4
+    ],
+    "cursor": [
+      205.7,
+      180.4
+    ]
+  },
+  "cast": {
+    "right": {
+      "phoenix": {
+        "key": "phoenix",
+        "float": 10
+      },
+      "katsu": {
+        "key": "katsu",
+        "hop": 11
+      },
+      "sword": {
+        "key": "amitie_sword",
+        "hop": 35
+      }
+    },
+    "left": {
+      "angry": {
+        "key": "don_angry",
+        "motion": "shake"
+      },
+      "normal": {
+        "key": "don_normal"
+      }
+    },
+    "bubbles": {
+      "shout_r": {
+        "key": "bubble_shout",
+        "mirror": true,
+        "dx": 49,
+        "dy": 16,
+        "x": 650,
+        "y": 270
+      },
+      "don_r": {
+        "key": "bubble_don",
+        "mirror": true,
+        "dx": 1,
+        "x": 640,
+        "y": 272
+      },
+      "cloud": {
+        "key": "bubble_cloud",
+        "x": 591,
+        "y": 265
+      },
+      "burst_r": {
+        "key": "bubble_burst",
+        "mirror": true,
+        "x": 615,
+        "y": 272
+      },
+      "wide_r": {
+        "key": "bubble_wide",
+        "mirror": true,
+        "dx": 32,
+        "x": 639,
+        "y": 272
+      },
+      "burst": {
+        "key": "bubble_burst",
+        "x": 615,
+        "y": 272
+      }
+    }
+  },
+  "cues": [
+    [
+      60,
+      "se_route1"
+    ],
+    [
+      84,
+      "se_route2"
+    ],
+    [
+      100,
+      "se_route3"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "route_path": [
+      0,
+      510
+    ],
+    "route_marker": [
+      0,
+      0
+    ],
+    "route_streak": [
+      0,
+      0
+    ],
+    "route_islands_7": [
+      2,
+      510
+    ],
+    "route_islands_top_7": [
+      3,
+      510
+    ],
+    "route_seal_aura": [
+      0,
+      0
+    ],
+    "route_seal": [
+      0,
+      0
+    ],
+    "route_pillar": [
+      0,
+      0
+    ],
+    "route_ring": [
+      0,
+      0
+    ],
+    "route_sparkle": [
+      0,
+      0
+    ],
+    "route_cursor": [
+      0,
+      0
+    ],
+    "talk_band": [
+      0,
+      11
+    ],
+    "talk_floor": [
+      0,
+      464
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "phoenix": [
+      643,
+      -557
+    ],
+    "don_angry": [
+      25,
+      174
+    ],
+    "bubble_shout": [
+      316,
+      92
+    ],
+    "katsu": [
+      845,
+      70
+    ],
+    "bubble_don": [
+      304,
+      148
+    ],
+    "don_normal": [
+      1,
+      188
+    ],
+    "bubble_cloud": [
+      312,
+      131
+    ],
+    "amitie_sword": [
+      794,
+      47
+    ],
+    "bubble_burst": [
+      160,
+      104
+    ],
+    "bubble_wide": [
+      344,
+      164
+    ],
+    "amitie_bust": [
+      835,
+      -63
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_barrier": {
+      "ja": "結界",
+      "en": "Barrier",
+      "zh": "结界",
+      "ko": "결계"
+    },
+    "battle_story_next": {
+      "ja": "フチでセリフをおくる",
+      "en": "Rim: next line",
+      "zh": "敲鼓边：下一句",
+      "ko": "테두리: 다음 대사"
+    },
+    "battle_story_next_bond": {
+      "ja": "つづきは、絆レベル<c=#ff7a00>{bond}</c>で!",
+      "en": "Continued at Bond Lv <c=#ff7a00>{bond}</c>!",
+      "zh": "后续请在羁绊等级<c=#ff7a00>{bond}</c>观看!",
+      "ko": "다음 이야기는 인연 레벨 <c=#ff7a00>{bond}</c>에서!"
+    },
+    "battle_story_epilogue": {
+      "ja": "エピローグ",
+      "en": "Epilogue",
+      "zh": "尾声",
+      "ko": "에필로그"
+    },
+    "battle_story_final": {
+      "ja": "ファイナル",
+      "en": "Final",
+      "zh": "最终",
+      "ko": "파이널"
+    },
+    "battle_story_stage": {
+      "ja": "ステージ",
+      "en": "Stage",
+      "zh": "关卡",
+      "ko": "스테이지"
+    },
+    "battle_story_first_half": {
+      "ja": "前半",
+      "en": "First Half",
+      "zh": "前半",
+      "ko": "전반"
+    },
+    "battle_story_second_half": {
+      "ja": "後半",
+      "en": "Second Half",
+      "zh": "后半",
+      "ko": "후반"
+    },
+    "battle_stage_7": {
+      "ja": "しゃくねつの火山",
+      "en": "Scorching Volcano",
+      "zh": "灼热火山",
+      "ko": "작열의 화산"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "route_path",
+          "x": 0,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_marker",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_streak",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_islands_7",
+          "x": 2,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_islands_top_7",
+          "x": 3,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_seal_aura",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_seal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_pillar",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_ring",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_sparkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_cursor",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "talk_band",
+          "x": 0,
+          "y": 11,
+          "center": false
+        },
+        {
+          "image": "talk_floor",
+          "x": 0,
+          "y": 464,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "phoenix",
+          "x": 643,
+          "y": -557,
+          "center": false
+        },
+        {
+          "image": "don_angry",
+          "x": 25,
+          "y": 174,
+          "center": false
+        },
+        {
+          "image": "bubble_shout",
+          "x": 316,
+          "y": 92,
+          "center": false
+        },
+        {
+          "image": "katsu",
+          "x": 845,
+          "y": 70,
+          "center": false
+        },
+        {
+          "image": "bubble_don",
+          "x": 304,
+          "y": 148,
+          "center": false
+        },
+        {
+          "image": "don_normal",
+          "x": 1,
+          "y": 188,
+          "center": false
+        },
+        {
+          "image": "bubble_cloud",
+          "x": 312,
+          "y": 131,
+          "center": false
+        },
+        {
+          "image": "amitie_sword",
+          "x": 794,
+          "y": 47,
+          "center": false
+        },
+        {
+          "image": "bubble_burst",
+          "x": 160,
+          "y": 104,
+          "center": false
+        },
+        {
+          "image": "bubble_wide",
+          "x": 344,
+          "y": 164,
+          "center": false
+        },
+        {
+          "image": "amitie_bust",
+          "x": 835,
+          "y": -63,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_route1",
+        "se_route2",
+        "se_route3",
+        "se_nextlevel",
+        "se_roar",
+        "se_norm",
+        "se_surprise1"
+      ]
+    }
+  ]
+}

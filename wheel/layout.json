@@ -1,0 +1,429 @@
+{
+  "difficulty_select_en": {
+    "x": 5,
+    "y": 5
+  },
+  "song_select_en": {
+    "x": 5,
+    "y": 5
+  },
+  "difficulty_select_ja": {
+    "x": 5,
+    "y": 5
+  },
+  "song_select_ja": {
+    "x": 5,
+    "y": 5
+  },
+  "arrow": {
+    "x": 412,
+    "y": 290
+  },
+  "song_num_bg": {
+    "x": 969,
+    "y": 23
+  },
+  "back_icon": {
+    "x": 23,
+    "y": 129
+  },
+  "back_icon_highlight": {
+    "x": 23,
+    "y": 129
+  },
+  "folder_texture_left_2": {
+    "y": 95
+  },
+  "folder_texture_left_1": {
+    "y": 95
+  },
+  "folder_texture_left_0": {
+    "y": 95
+  },
+  "folder_texture_2": {
+    "x": 32,
+    "y": 95
+  },
+  "folder_texture_1": {
+    "x": 32,
+    "y": 95
+  },
+  "folder_texture_0": {
+    "x": 32,
+    "y": 95
+  },
+  "folder_texture_right_2": {
+    "x": 64,
+    "y": 95
+  },
+  "folder_texture_right_1": {
+    "x": 64,
+    "y": 95
+  },
+  "folder_texture_right_0": {
+    "x": 64,
+    "y": 95
+  },
+  "folder_clip_2": {
+    "x": 4,
+    "y": 89
+  },
+  "folder_clip_1": {
+    "x": 4,
+    "y": 89
+  },
+  "folder_clip_0": {
+    "x": 4,
+    "y": 89
+  },
+  "folder_top_2": {
+    "x": 530,
+    "y": 189
+  },
+  "folder_top_1": {
+    "x": 530,
+    "y": 189
+  },
+  "folder_top_0": {
+    "x": 530,
+    "y": 189
+  },
+  "folder_top_edge_2": {
+    "x": 483,
+    "y": 189
+  },
+  "folder_top_edge_1": {
+    "x": 483,
+    "y": 189
+  },
+  "folder_top_edge_0": {
+    "x": 483,
+    "y": 189
+  },
+  "folder_graphic_8": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_9": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_14": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_12": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_13": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_11": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_10": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_4": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_5": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_7": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_6": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_2": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_3": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_1": {
+    "x": 470,
+    "y": 180
+  },
+  "folder_graphic_0": {
+    "x": 470,
+    "y": 180
+  },
+  "crown_fc_4": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_fc_2": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_fc_3": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_fc_1": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_fc_0": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_dfc_4": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_dfc_2": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_dfc_3": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_dfc_1": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_dfc_0": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_clear_4": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_clear_2": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_clear_3": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_clear_1": {
+    "x": 20,
+    "y": 64
+  },
+  "crown_clear_0": {
+    "x": 20,
+    "y": 64
+  },
+  "song_count_back": {
+    "x": 470,
+    "y": 125
+  },
+  "s_crown_dfc": {
+    "x": 473,
+    "y": 175
+  },
+  "s_crown_fc": {
+    "x": 473,
+    "y": 175
+  },
+  "s_crown_clear": {
+    "x": 473,
+    "y": 175
+  },
+  "s_crown_outline": {
+    "x": 473,
+    "y": 175
+  },
+  "difficulty_bar_4": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_2": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_3": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_1": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_0": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_shadow_2": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_shadow_3": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_shadow_1": {
+    "x": 458,
+    "y": 210
+  },
+  "difficulty_bar_shadow_0": {
+    "x": 458,
+    "y": 210
+  },
+  "star": {
+    "x": 474,
+    "y": 490
+  },
+  "branch_indicator": {
+    "x": 474,
+    "y": 336
+  },
+  "branch_indicator_diff": {
+    "x": 470,
+    "y": 293
+  },
+  "branch_indicator_ura": {
+    "x": 470,
+    "y": 293
+  },
+  "star_ura": {
+    "x": 482,
+    "y": 471
+  },
+  "yellow_box_bottom_right": {
+    "y": 4
+  },
+  "yellow_box_bottom_left": {
+    "y": 4
+  },
+  "yellow_box_top_right": {},
+  "yellow_box_top_left": {},
+  "yellow_box_left": {
+    "y2": -5
+  },
+  "yellow_box_right": {
+    "y2": -5
+  },
+  "yellow_box_bottom": {
+    "y": 4
+  },
+  "yellow_box_top": {
+    "x2": 7
+  },
+  "yellow_box_center": {
+    "x2": 7,
+    "y2": -5
+  },
+  "shadow_bottom_left": {
+    "y": 546,
+    "x": 10
+  },
+  "shadow_bottom_right": {
+    "x": 70,
+    "y": 546
+  },
+  "shadow_bottom": {
+    "x": 42,
+    "y": 546,
+    "x2": 28
+  },
+  "shadow_right": {
+    "x": 70,
+    "y": 132,
+    "y2": 414
+  },
+  "shadow_top_right": {
+    "y": 100,
+    "x": 70
+  },
+  "branch_indicator_bg": {
+    "x": 474,
+    "y": 336
+  },
+  "1p_outline": {
+    "x": 461,
+    "y": 132
+  },
+  "2p_outline": {
+    "x": 461,
+    "y": 132
+  },
+  "1p_outline_back": {
+    "x": 243,
+    "y": 110
+  },
+  "2p_outline_back": {
+    "x": 243,
+    "y": 110
+  },
+  "back_en": {
+    "x": 243,
+    "y": 110
+  },
+  "option_en": {
+    "x": 313,
+    "y": 110
+  },
+  "back_ja": {
+    "x": 243,
+    "y": 110
+  },
+  "option_ja": {
+    "x": 313,
+    "y": 110
+  },
+  "1p_balloon": {
+    "x": 450,
+    "y": 7
+  },
+  "2p_balloon": {
+    "x": 450,
+    "y": 7
+  },
+  "diff_tower_4": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_2": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_3": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_1": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_0": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_shadow_2": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_shadow_3": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_shadow_1": {
+    "x": 450,
+    "y": 90
+  },
+  "diff_tower_shadow_0": {
+    "x": 450,
+    "y": 90
+  },
+  "ura_oni_plate": {
+    "x": 807,
+    "y": 130
+  }
+}

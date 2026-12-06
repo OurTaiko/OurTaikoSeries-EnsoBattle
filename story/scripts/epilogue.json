@@ -1,0 +1,498 @@
+{
+  "id": "epilogue",
+  "kind": "chat",
+  "title": {
+    "ja": "演奏のちから",
+    "en": "The Power of Performance"
+  },
+  "visual": "pytaiko-green",
+  "stage": 1,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": true,
+  "scene": {
+    "kind": "chat",
+    "stage": 1,
+    "epilogue": true,
+    "lines": [
+      {
+        "right": "none",
+        "left": "none",
+        "bubble": "box_r",
+        "se": "norm",
+        "text": {
+          "ja": "さいごのたたかいから\n1年後…",
+          "en": "One year after\nthe final battle..."
+        }
+      },
+      {
+        "right": "joy",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "明日はひさしぶりの\nアイドルコンサート!",
+          "en": "Tomorrow is my first\nidol concert in ages!"
+        }
+      },
+      {
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "ワタシも、出演するから、\n準備におおいそがし!",
+          "en": "I'm performing too,\nso I'm busy getting ready!"
+        }
+      },
+      {
+        "right": "smile",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "王国もすっかり元通りになったわ。",
+          "en": "The kingdom is completely back to normal."
+        }
+      },
+      {
+        "right": "worried",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "どんちゃんがいなくなってから\nもう1年、はやいなあ〜…",
+          "en": "It's already been a year since\nDon-chan left. Time flies..."
+        }
+      },
+      {
+        "right": "smile",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "ワタシの剣はこわれてしまったし、\nふしぎな力も、うしなってしまったけど",
+          "en": "My sword broke,\nand I lost its strange power, but"
+        }
+      },
+      {
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "どんちゃんとの旅の思い出と\n守り抜いた平和は、一生の宝物。",
+          "en": "the memories of my journey with Don-chan\nand the peace we protected are treasures for life."
+        }
+      },
+      {
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "どんちゃんは、きっと、今も\nどこかで旅をつづけているのよね",
+          "en": "I bet Don-chan is still out there\nsomewhere, traveling on."
+        }
+      },
+      {
+        "right": "joy",
+        "bubble": "don_r",
+        "se": "shine",
+        "text": {
+          "ja": "またどこかで会えるといいな、\nそれじゃあ、またね!",
+          "en": "I hope we meet again someday.\nSee you!"
+        }
+      },
+      {
+        "right": "none",
+        "bubble": "none",
+        "card": "the_end",
+        "text": {
+          "ja": "おしまい",
+          "en": "The End"
+        }
+      },
+      {
+        "card": "ending",
+        "text": {
+          "ja": "どんちゃんとアミティの旅は\nおしまいですが、\n演奏バトルモードは引き続き\nお楽しみいただけます。",
+          "en": "Don-chan and Amitie's journey\nends here, but you can keep\nenjoying Enso Battle\nmode."
+        }
+      }
+    ]
+  },
+  "music": "bgm",
+  "endingSparkles": [
+    [
+      807,
+      257
+    ],
+    [
+      308,
+      430
+    ],
+    [
+      930,
+      436
+    ],
+    [
+      413,
+      263
+    ],
+    [
+      145,
+      115
+    ]
+  ],
+  "cast": {
+    "right": {
+      "joy": {
+        "key": "amitie_joy",
+        "hop": 114
+      },
+      "smile": {
+        "key": "amitie_smile",
+        "hop": 84
+      },
+      "worried": {
+        "key": "amitie_worried",
+        "hop": 84
+      }
+    },
+    "left": {},
+    "bubbles": {
+      "box_r": {
+        "key": "bubble_box",
+        "mirror": true,
+        "x": 639,
+        "y": 272
+      },
+      "don_r": {
+        "key": "bubble_don",
+        "mirror": true,
+        "dx": 1,
+        "x": 640,
+        "y": 272
+      }
+    }
+  },
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "route_path": [
+      0,
+      510
+    ],
+    "route_marker": [
+      0,
+      0
+    ],
+    "route_streak": [
+      0,
+      0
+    ],
+    "route_islands_1": [
+      0,
+      510
+    ],
+    "route_islands_top_1": [
+      0,
+      510
+    ],
+    "route_seal_aura": [
+      0,
+      0
+    ],
+    "route_seal": [
+      0,
+      0
+    ],
+    "route_pillar": [
+      0,
+      0
+    ],
+    "route_ring": [
+      0,
+      0
+    ],
+    "route_sparkle": [
+      0,
+      0
+    ],
+    "route_cursor": [
+      0,
+      0
+    ],
+    "talk_band": [
+      0,
+      11
+    ],
+    "talk_floor": [
+      0,
+      464
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "bubble_box": [
+      299,
+      157
+    ],
+    "amitie_joy": [
+      835,
+      53
+    ],
+    "bubble_don": [
+      304,
+      148
+    ],
+    "amitie_smile": [
+      835,
+      50
+    ],
+    "amitie_worried": [
+      836,
+      51
+    ],
+    "ending_art": [
+      0,
+      0
+    ],
+    "ending_panel": [
+      254,
+      292
+    ],
+    "ending_sparkle": [
+      0,
+      0
+    ],
+    "amitie_bust": [
+      835,
+      -63
+    ],
+    "don_normal": [
+      1,
+      188
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_barrier": {
+      "ja": "結界",
+      "en": "Barrier",
+      "zh": "结界",
+      "ko": "결계"
+    },
+    "battle_story_next": {
+      "ja": "フチでセリフをおくる",
+      "en": "Rim: next line",
+      "zh": "敲鼓边：下一句",
+      "ko": "테두리: 다음 대사"
+    },
+    "battle_story_next_bond": {
+      "ja": "つづきは、絆レベル<c=#ff7a00>{bond}</c>で!",
+      "en": "Continued at Bond Lv <c=#ff7a00>{bond}</c>!",
+      "zh": "后续请在羁绊等级<c=#ff7a00>{bond}</c>观看!",
+      "ko": "다음 이야기는 인연 레벨 <c=#ff7a00>{bond}</c>에서!"
+    },
+    "battle_story_epilogue": {
+      "ja": "エピローグ",
+      "en": "Epilogue",
+      "zh": "尾声",
+      "ko": "에필로그"
+    },
+    "battle_story_final": {
+      "ja": "ファイナル",
+      "en": "Final",
+      "zh": "最终",
+      "ko": "파이널"
+    },
+    "battle_story_stage": {
+      "ja": "ステージ",
+      "en": "Stage",
+      "zh": "关卡",
+      "ko": "스테이지"
+    },
+    "battle_story_first_half": {
+      "ja": "前半",
+      "en": "First Half",
+      "zh": "前半",
+      "ko": "전반"
+    },
+    "battle_story_second_half": {
+      "ja": "後半",
+      "en": "Second Half",
+      "zh": "后半",
+      "ko": "후반"
+    },
+    "battle_stage_1": {
+      "ja": "はじまりの草原",
+      "en": "Plains of Beginnings",
+      "zh": "起始草原",
+      "ko": "시작의 초원"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "route_path",
+          "x": 0,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_marker",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_streak",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_islands_1",
+          "x": 0,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_islands_top_1",
+          "x": 0,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_seal_aura",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_seal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_pillar",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_ring",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_sparkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_cursor",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "talk_band",
+          "x": 0,
+          "y": 11,
+          "center": false
+        },
+        {
+          "image": "talk_floor",
+          "x": 0,
+          "y": 464,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "bubble_box",
+          "x": 299,
+          "y": 157,
+          "center": false
+        },
+        {
+          "image": "amitie_joy",
+          "x": 835,
+          "y": 53,
+          "center": false
+        },
+        {
+          "image": "bubble_don",
+          "x": 304,
+          "y": 148,
+          "center": false
+        },
+        {
+          "image": "amitie_smile",
+          "x": 835,
+          "y": 50,
+          "center": false
+        },
+        {
+          "image": "amitie_worried",
+          "x": 836,
+          "y": 51,
+          "center": false
+        },
+        {
+          "image": "ending_art",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "ending_panel",
+          "x": 254,
+          "y": 292,
+          "center": false
+        },
+        {
+          "image": "ending_sparkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "amitie_bust",
+          "x": 835,
+          "y": -63,
+          "center": false
+        },
+        {
+          "image": "don_normal",
+          "x": 1,
+          "y": 188,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_route1",
+        "se_route2",
+        "se_route3",
+        "se_norm",
+        "se_shine"
+      ]
+    }
+  ]
+}

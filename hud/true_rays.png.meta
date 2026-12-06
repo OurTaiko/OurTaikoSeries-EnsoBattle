@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 7c375e589838143b99aaae7839173c81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2597822917318534738
+    second: true_rays_0
+  - first:
+      213: 6319655987875768956
+    second: true_rays_1
+  - first:
+      213: 7026743070957235058
+    second: true_rays_2
+  - first:
+      213: 7058272477168947863
+    second: true_rays_3
+  - first:
+      213: 2743035113819559210
+    second: true_rays_4
+  - first:
+      213: 1660617320183186016
+    second: true_rays_5
+  - first:
+      213: 6036520881313755151
+    second: true_rays_6
+  - first:
+      213: -1001825056540934083
+    second: true_rays_7
+  - first:
+      213: 240842101437190443
+    second: true_rays_8
+  - first:
+      213: -62347036543065179
+    second: true_rays_9
+  - first:
+      213: 1879240044487005205
+    second: true_rays_10
+  - first:
+      213: 2789711173030661352
+    second: true_rays_11
+  - first:
+      213: -3201656194167445824
+    second: true_rays_12
+  - first:
+      213: 6375041418022626767
+    second: true_rays_13
+  - first:
+      213: -143628155869235296
+    second: true_rays_14
+  - first:
+      213: 7954681792555025117
+    second: true_rays_15
+  - first:
+      213: 1173563031981755092
+    second: true_rays_16
+  - first:
+      213: -8096901763472979586
+    second: true_rays_17
+  - first:
+      213: 8801687081471418360
+    second: true_rays_18
+  - first:
+      213: 4882698470267353760
+    second: true_rays_19
+  - first:
+      213: 4687658547805064562
+    second: true_rays_20
+  - first:
+      213: -6708148586875992359
+    second: true_rays_21
+  - first:
+      213: -3902749355113068814
+    second: true_rays_22
+  - first:
+      213: 1236041128635751920
+    second: true_rays_23
+  - first:
+      213: -6162119963965970102
+    second: true_rays_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: true_rays_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 137
+        width: 109
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256e320fd225d0420800000000000000
+      internalID: 2597822917318534738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 176
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a610453ade3b750800000000000000
+      internalID: 6319655987875768956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_2
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 148
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27be7500891048160800000000000000
+      internalID: 7026743070957235058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 165
+        width: 51
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7925291fb6504f160800000000000000
+      internalID: 7058272477168947863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 148
+        width: 55
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2553ad17e7311620800000000000000
+      internalID: 2743035113819559210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_5
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 145
+        width: 20
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062416587a2bb0710800000000000000
+      internalID: 1660617320183186016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_6
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 157
+        width: 24
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f003fe932c706c350800000000000000
+      internalID: 6036520881313755151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_7
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 150
+        width: 39
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30cac14b6dc812f0800000000000000
+      internalID: -1001825056540934083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_8
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 140
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b215f1f7d94a75300800000000000000
+      internalID: 240842101437190443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 155
+        width: 45
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a36d0a53bf722ff0800000000000000
+      internalID: -62347036543065179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_10
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 136
+        width: 105
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51456532dd6641a10800000000000000
+      internalID: 1879240044487005205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 187
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec4e66088b07b620800000000000000
+      internalID: 2789711173030661352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 97
+        width: 115
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c668bd87ae6193d0800000000000000
+      internalID: -3201656194167445824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 141
+        width: 70
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc524ada462b87850800000000000000
+      internalID: 6375041418022626767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_14
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 56
+        width: 101
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a77ba504fab10ef0800000000000000
+      internalID: -143628155869235296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_15
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 33
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd28282d1f4b46e60800000000000000
+      internalID: 7954681792555025117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_16
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 67
+        width: 106
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da8dca1c55594010800000000000000
+      internalID: 1173563031981755092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_17
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 98
+        width: 107
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7985feceb602af80800000000000000
+      internalID: -8096901763472979586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_18
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 124
+        width: 104
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff9f3b64cfd52a70800000000000000
+      internalID: 8801687081471418360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_19
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 18
+        width: 63
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaf0a99364d2c340800000000000000
+      internalID: 4882698470267353760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_20
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 7
+        width: 12
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d8e3aec98ed0140800000000000000
+      internalID: 4687658547805064562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 6
+        width: 19
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6c7bac66ed7e2a0800000000000000
+      internalID: -6708148586875992359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_22
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 10
+        width: 43
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6c911a326a6d9c0800000000000000
+      internalID: -3902749355113068814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_23
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 26
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd5b109bdc472110800000000000000
+      internalID: 1236041128635751920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: true_rays_24
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 44
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4927748a80cb7aa0800000000000000
+      internalID: -6162119963965970102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      true_rays_0: 2597822917318534738
+      true_rays_1: 6319655987875768956
+      true_rays_10: 1879240044487005205
+      true_rays_11: 2789711173030661352
+      true_rays_12: -3201656194167445824
+      true_rays_13: 6375041418022626767
+      true_rays_14: -143628155869235296
+      true_rays_15: 7954681792555025117
+      true_rays_16: 1173563031981755092
+      true_rays_17: -8096901763472979586
+      true_rays_18: 8801687081471418360
+      true_rays_19: 4882698470267353760
+      true_rays_2: 7026743070957235058
+      true_rays_20: 4687658547805064562
+      true_rays_21: -6708148586875992359
+      true_rays_22: -3902749355113068814
+      true_rays_23: 1236041128635751920
+      true_rays_24: -6162119963965970102
+      true_rays_3: 7058272477168947863
+      true_rays_4: 2743035113819559210
+      true_rays_5: 1660617320183186016
+      true_rays_6: 6036520881313755151
+      true_rays_7: -1001825056540934083
+      true_rays_8: 240842101437190443
+      true_rays_9: -62347036543065179
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

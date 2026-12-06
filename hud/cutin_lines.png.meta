@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 616f3be72ba60496aa80b8a4b7d2fb02
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8168547095549271416
+    second: cutin_lines_0
+  - first:
+      213: -2227296821043114122
+    second: cutin_lines_1
+  - first:
+      213: -5836284818967629958
+    second: cutin_lines_2
+  - first:
+      213: -5933903506225616903
+    second: cutin_lines_3
+  - first:
+      213: -1489881099201161703
+    second: cutin_lines_4
+  - first:
+      213: -6024889059902400525
+    second: cutin_lines_5
+  - first:
+      213: -60581013809269577
+    second: cutin_lines_6
+  - first:
+      213: 480711030524697738
+    second: cutin_lines_7
+  - first:
+      213: 287690500769564449
+    second: cutin_lines_8
+  - first:
+      213: 759791215730031938
+    second: cutin_lines_9
+  - first:
+      213: 5293258535756123968
+    second: cutin_lines_10
+  - first:
+      213: 5849268095636648207
+    second: cutin_lines_11
+  - first:
+      213: -5761563995856727072
+    second: cutin_lines_12
+  - first:
+      213: 3534617846950494379
+    second: cutin_lines_13
+  - first:
+      213: 2154385196550937967
+    second: cutin_lines_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cutin_lines_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 674
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882acb602bd73ae80800000000000000
+      internalID: -8168547095549271416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 308
+        width: 472
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f4e5c875d0711e0800000000000000
+      internalID: -2227296821043114122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 277
+        width: 593
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fed6d01e9510fa0800000000000000
+      internalID: -5836284818967629958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 265
+        width: 592
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72af3433a86ada0800000000000000
+      internalID: -5933903506225616903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 234
+        width: 530
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916db84b801e25be0800000000000000
+      internalID: -1489881099201161703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 306
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7516d325b436ca0800000000000000
+      internalID: -6024889059902400525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 306
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4f3cf83e5c82ff0800000000000000
+      internalID: -60581013809269577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 472
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c5906a224dba600800000000000000
+      internalID: 480711030524697738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 138
+        width: 306
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127cf977cf41ef300800000000000000
+      internalID: 287690500769564449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 592
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dfc0dc5125b8a00800000000000000
+      internalID: 759791215730031938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 530
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f4c08e79e657940800000000000000
+      internalID: 5293258535756123968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 472
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01b27c9756cc2150800000000000000
+      internalID: 5849268095636648207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 530
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e397446210da00b0800000000000000
+      internalID: -5761563995856727072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 674
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba08d30643c7d0130800000000000000
+      internalID: 3534617846950494379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cutin_lines_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 673
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d57cdfbe9e5ed10800000000000000
+      internalID: 2154385196550937967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cutin_lines_0: -8168547095549271416
+      cutin_lines_1: -2227296821043114122
+      cutin_lines_10: 5293258535756123968
+      cutin_lines_11: 5849268095636648207
+      cutin_lines_12: -5761563995856727072
+      cutin_lines_13: 3534617846950494379
+      cutin_lines_14: 2154385196550937967
+      cutin_lines_2: -5836284818967629958
+      cutin_lines_3: -5933903506225616903
+      cutin_lines_4: -1489881099201161703
+      cutin_lines_5: -6024889059902400525
+      cutin_lines_6: -60581013809269577
+      cutin_lines_7: 480711030524697738
+      cutin_lines_8: 287690500769564449
+      cutin_lines_9: 759791215730031938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

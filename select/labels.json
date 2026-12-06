@@ -1,0 +1,74 @@
+{
+  "battle_partner_amitie": {
+    "ja": "アミティ",
+    "en": "Amitie",
+    "zh": "阿米提",
+    "ko": "아미티"
+  },
+  "battle_stage_1": {
+    "ja": "はじまりの草原",
+    "en": "Plains of Beginnings",
+    "zh": "起始草原",
+    "ko": "시작의 초원"
+  },
+  "battle_stage_2": {
+    "ja": "草原の結界",
+    "en": "Plains Barrier",
+    "zh": "草原结界",
+    "ko": "초원의 결계"
+  },
+  "battle_stage_3": {
+    "ja": "ゆうやけの岩山",
+    "en": "Sunset Rocky Mountain",
+    "zh": "夕阳岩山",
+    "ko": "노을의 바위산"
+  },
+  "battle_stage_4": {
+    "ja": "岩山の結界",
+    "en": "Rocky Mountain Barrier",
+    "zh": "岩山结界",
+    "ko": "바위산의 결계"
+  },
+  "battle_stage_5": {
+    "ja": "しおさいの海辺",
+    "en": "Seaside of Tidal Breeze",
+    "zh": "潮声海边",
+    "ko": "파도 소리의 해변"
+  },
+  "battle_stage_6": {
+    "ja": "海辺の結界",
+    "en": "Seaside Barrier",
+    "zh": "海边结界",
+    "ko": "해변의 결계"
+  },
+  "battle_stage_7": {
+    "ja": "しゃくねつの火山",
+    "en": "Scorching Volcano",
+    "zh": "灼热火山",
+    "ko": "작열의 화산"
+  },
+  "battle_stage_8": {
+    "ja": "火山の結界",
+    "en": "Volcano Barrier",
+    "zh": "火山结界",
+    "ko": "화산의 결계"
+  },
+  "battle_stage_9": {
+    "ja": "さいはての大地",
+    "en": "Land's End",
+    "zh": "天涯大地",
+    "ko": "끝없는 대지"
+  },
+  "battle_stage_10": {
+    "ja": "最終決戦 竜王",
+    "en": "Final Battle: Dragon King",
+    "zh": "最终决战 龙王",
+    "ko": "최종 결전 용왕"
+  },
+  "battle_stage_11": {
+    "ja": "対決!マオウ",
+    "en": "Showdown! Maou",
+    "zh": "对决!魔王",
+    "ko": "대결! 마오우"
+  }
+}

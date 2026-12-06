@@ -1,0 +1,542 @@
+{
+  "id": "boss_rules",
+  "kind": "intro",
+  "title": {
+    "ja": "ボスバトルのルール",
+    "en": "Boss Battle Rules"
+  },
+  "visual": "pytaiko-green",
+  "stage": 1,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "intro",
+    "pages": [
+      {
+        "panel": "rules_card_blue",
+        "sparkles": [
+          639.95,
+          374.25
+        ],
+        "title": {
+          "ja": "ボスバトルのルール",
+          "en": "Boss Battle Rules"
+        }
+      },
+      {
+        "panel": "rules_panel_blue",
+        "loop": [
+          77,
+          118
+        ],
+        "tab": {
+          "ja": "ボスバトルのルール",
+          "en": "Boss Battle Rules"
+        },
+        "header": {
+          "ja": "ボスにはライフがある!",
+          "en": "Bosses have life!"
+        },
+        "items": [
+          {
+            "key": "boss_play_shot",
+            "at": 35
+          },
+          {
+            "key": "boss_life",
+            "at": 36
+          },
+          {
+            "key": "boss_life_ring",
+            "at": 36,
+            "to": 99
+          },
+          {
+            "key": "boss_bubble_hit",
+            "at": 36,
+            "x": 313,
+            "y": 311,
+            "text": {
+              "ja": "音符をたたくと\nライフをへらせる!",
+              "en": "Hit notes to\nlower its life!"
+            }
+          },
+          {
+            "key": "boss_burst",
+            "at": 74,
+            "x": 312,
+            "y": 492,
+            "style": "light",
+            "text": {
+              "ja": "ライフを0にすると\nボスをたおせる!",
+              "en": "Bring it to 0\nto defeat the boss!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "rules_panel_blue",
+        "tab": {
+          "ja": "ボスバトルのルール",
+          "en": "Boss Battle Rules"
+        },
+        "header": {
+          "ja": "1回ではたおせないかも!?",
+          "en": "Can't win in one go!?"
+        },
+        "items": [
+          {
+            "at": 39,
+            "x": 460,
+            "y": 268,
+            "size": 34,
+            "width": 560,
+            "text": {
+              "ja": "1回の演奏でライフを0にできなくても",
+              "en": "Even if one song can't empty its life,"
+            }
+          },
+          {
+            "at": 75,
+            "x": 460,
+            "y": 320,
+            "size": 46,
+            "color": [
+              255,
+              225,
+              40,
+              255
+            ],
+            "outline": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "thickness": 5,
+            "width": 580,
+            "text": {
+              "ja": "1度へらしたライフは、そのまま!",
+              "en": "the damage you dealt stays!"
+            }
+          },
+          {
+            "key": "boss_retry",
+            "at": 118,
+            "x": 518,
+            "y": 492,
+            "text": {
+              "ja": "たおせるまで何度でも\nチャレンジできるよ!",
+              "en": "Try again as many\ntimes as it takes!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "rules_panel_blue",
+        "tab": {
+          "ja": "ボスバトルのルール",
+          "en": "Boss Battle Rules"
+        },
+        "header": {
+          "ja": "ボスをたおして次のステージへ!",
+          "en": "Beat the boss to reach the next stage!"
+        },
+        "items": [
+          {
+            "key": "boss_bubble_amitie",
+            "at": 41,
+            "fade": 8,
+            "x": 387,
+            "y": 336,
+            "text": {
+              "ja": "ボスをたおすと\n次のステージがあそべるよ!",
+              "en": "Beat the boss to\nplay the next stage!"
+            }
+          },
+          {
+            "key": "boss_bubble_don",
+            "at": 96,
+            "fade": 8,
+            "x": 940,
+            "y": 334,
+            "text": {
+              "ja": "どんなステージか\nたのしみだドン",
+              "en": "Can't wait to see\nthe next stage, Don!"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "music": "bgm",
+  "twinkles": {
+    "x": 642.4,
+    "y": 360.2,
+    "spots": [
+      [
+        1,
+        217.65,
+        67.95,
+        0
+      ],
+      [
+        0.727,
+        -185,
+        188.4,
+        0
+      ],
+      [
+        0.455,
+        -176.6,
+        37.9,
+        0
+      ],
+      [
+        0.424,
+        -17.9,
+        32.75,
+        0
+      ],
+      [
+        0.606,
+        -221.15,
+        -74.25,
+        0
+      ],
+      [
+        0.424,
+        -185.9,
+        -277.25,
+        0
+      ],
+      [
+        0.424,
+        421.1,
+        -295.25,
+        0
+      ],
+      [
+        0.333,
+        444.2,
+        -277.75,
+        1
+      ],
+      [
+        0.303,
+        546.85,
+        -309.95,
+        0
+      ],
+      [
+        0.342,
+        609.25,
+        -197.7,
+        1
+      ],
+      [
+        0.303,
+        104.9,
+        -270.95,
+        0
+      ],
+      [
+        0.152,
+        -210.55,
+        -321.8,
+        0
+      ],
+      [
+        0.364,
+        -300.5,
+        -301.6,
+        1
+      ],
+      [
+        0.364,
+        -372.45,
+        -298.6,
+        0
+      ],
+      [
+        0.303,
+        -424.05,
+        -268.95,
+        1
+      ],
+      [
+        0.242,
+        -592.6,
+        -242.3,
+        0
+      ],
+      [
+        0.727,
+        -603.95,
+        -208.55,
+        1
+      ],
+      [
+        0.273,
+        -569.3,
+        66.85,
+        0
+      ],
+      [
+        0.183,
+        -337.2,
+        137.35,
+        1
+      ],
+      [
+        1,
+        -201.35,
+        61.95,
+        1
+      ],
+      [
+        0.636,
+        190.15,
+        190.9,
+        1
+      ],
+      [
+        0.364,
+        187.5,
+        32.4,
+        1
+      ],
+      [
+        0.364,
+        -137.5,
+        228.35,
+        1
+      ],
+      [
+        0.364,
+        -195.5,
+        -103.6,
+        1
+      ],
+      [
+        0.424,
+        -109.9,
+        -290.25,
+        1
+      ]
+    ]
+  },
+  "cues": [
+    [
+      6,
+      "vo_explain"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "prologue_world": [
+      0,
+      0
+    ],
+    "twinkle": [
+      0,
+      0
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "page_arrow": [
+      0,
+      0
+    ],
+    "rules_card_blue": [
+      0,
+      0
+    ],
+    "rules_sparkle_purple": [
+      0,
+      0
+    ],
+    "rules_sparkle_teal": [
+      0,
+      0
+    ],
+    "rules_sparkle_blue": [
+      0,
+      0
+    ],
+    "rules_panel_blue": [
+      0,
+      0
+    ],
+    "boss_play_shot": [
+      490,
+      236
+    ],
+    "boss_life": [
+      472,
+      233
+    ],
+    "boss_life_ring": [
+      476,
+      232
+    ],
+    "boss_bubble_hit": [
+      143,
+      227
+    ],
+    "boss_burst": [
+      82,
+      390
+    ],
+    "boss_retry": [
+      166,
+      222
+    ],
+    "boss_bubble_amitie": [
+      157,
+      227
+    ],
+    "boss_bubble_don": [
+      615,
+      194
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_page": {
+      "ja": "フチでページいどう",
+      "en": "Rim: turn page",
+      "zh": "敲鼓边：翻页",
+      "ko": "테두리: 페이지 이동"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "prologue_world",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "twinkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "page_arrow",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_card_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_purple",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_teal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_panel_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_play_shot",
+          "x": 490,
+          "y": 236,
+          "center": false
+        },
+        {
+          "image": "boss_life",
+          "x": 472,
+          "y": 233,
+          "center": false
+        },
+        {
+          "image": "boss_life_ring",
+          "x": 476,
+          "y": 232,
+          "center": false
+        },
+        {
+          "image": "boss_bubble_hit",
+          "x": 143,
+          "y": 227,
+          "center": false
+        },
+        {
+          "image": "boss_burst",
+          "x": 82,
+          "y": 390,
+          "center": false
+        },
+        {
+          "image": "boss_retry",
+          "x": 166,
+          "y": 222,
+          "center": false
+        },
+        {
+          "image": "boss_bubble_amitie",
+          "x": 157,
+          "y": 227,
+          "center": false
+        },
+        {
+          "image": "boss_bubble_don",
+          "x": 615,
+          "y": 194,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "vo_explain"
+      ]
+    }
+  ]
+}

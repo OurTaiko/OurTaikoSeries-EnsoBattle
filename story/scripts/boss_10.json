@@ -1,0 +1,165 @@
+{
+  "id": "boss_10",
+  "kind": "boss",
+  "title": {
+    "ja": "竜王",
+    "en": "Dragon King"
+  },
+  "visual": "pytaiko-green",
+  "stage": 10,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "boss",
+    "stage": 10,
+    "from": "stage_lands_end",
+    "to": "stage_final",
+    "entry": "dragon",
+    "rest": [
+      -4,
+      0
+    ],
+    "name": {
+      "ja": "竜王",
+      "en": "Dragon King"
+    }
+  },
+  "music": "bgm_boss",
+  "shadow": {
+    "key": "boss_dragon_shadow",
+    "x": 854,
+    "y": 360,
+    "at": 139,
+    "to": 159
+  },
+  "flames": {
+    "key": "boss_dragon_flames",
+    "at": 109,
+    "x": [
+      330,
+      990
+    ]
+  },
+  "finalTitle": {
+    "ja": "最終決戦",
+    "en": "Final Battle"
+  },
+  "cues": [
+    [
+      140,
+      "se_dragon_appear"
+    ],
+    [
+      187,
+      "se_boss_title"
+    ],
+    [
+      187,
+      "vo_lastboss_amt"
+    ],
+    [
+      227,
+      "se_boss_subtitle"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "boss_vignette": [
+      0,
+      0
+    ],
+    "boss_lines": [
+      0,
+      0
+    ],
+    "boss_title_band": [
+      0,
+      0
+    ],
+    "boss_title_line": [
+      0,
+      0
+    ],
+    "boss_dragon_shadow": [
+      0,
+      0
+    ],
+    "boss_dragon_flames": [
+      0,
+      0
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_stage_10": {
+      "ja": "最終決戦 竜王",
+      "en": "Final Battle: Dragon King",
+      "zh": "最终决战 龙王",
+      "ko": "최종 결전 용왕"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "boss_vignette",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_lines",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_band",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_title_line",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_dragon_shadow",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "boss_dragon_flames",
+          "x": 0,
+          "y": 0,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_dragon_appear",
+        "se_boss_title",
+        "vo_lastboss_amt",
+        "se_boss_subtitle"
+      ]
+    }
+  ]
+}

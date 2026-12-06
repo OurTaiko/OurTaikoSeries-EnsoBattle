@@ -1,0 +1,599 @@
+{
+  "id": "chat_5_4b",
+  "kind": "chat",
+  "title": {
+    "ja": "chat_5_4b",
+    "en": "chat_5_4b"
+  },
+  "visual": "pytaiko-green",
+  "stage": 5,
+  "node": 4,
+  "half": "second",
+  "nextBond": 37,
+  "epilogue": false,
+  "scene": {
+    "kind": "chat",
+    "stage": 5,
+    "node": 4,
+    "half": "second",
+    "next_bond": 37,
+    "lines": [
+      {
+        "right": "none",
+        "left": "shock",
+        "bubble": "wide",
+        "se": "absurd",
+        "text": {
+          "ja": "はやくたすけに行かないと…\nかっちゃんが心配だドン…。",
+          "en": "We have to hurry and save him...\nI'm worried about Katsu-chan, don..."
+        }
+      },
+      {
+        "right": "worried",
+        "bubble": "wide_r",
+        "se": "norm",
+        "text": {
+          "ja": "なにか手がかりを探さないと…",
+          "en": "We need to find some clue..."
+        }
+      },
+      {
+        "right": "bust_worried",
+        "left": "cheer",
+        "bubble": "wide",
+        "se": "norm",
+        "text": {
+          "ja": "アミティ!あしもとを見るドン!!",
+          "en": "Amitie! Look at your feet, don!!"
+        }
+      },
+      {
+        "right": "worried",
+        "bubble": "wide_r",
+        "se": "norm",
+        "text": {
+          "ja": "なにかしら?\n茶色くて細長いものがあるわ。",
+          "en": "What's this?\nSomething brown and long and thin."
+        }
+      },
+      {
+        "left": "normal",
+        "bubble": "wide",
+        "se": "norm",
+        "text": {
+          "ja": "これは…",
+          "en": "This is..."
+        }
+      },
+      {
+        "left": "angry",
+        "bubble": "burst",
+        "se": "vslap",
+        "text": {
+          "ja": "かっちゃんの好物、\n焼きそばの麺だドン!!",
+          "en": "Katsu-chan's favorite food...\nYakisoba noodles, don!!"
+        }
+      },
+      {
+        "right": "smile",
+        "bubble": "wide_r",
+        "se": "norm",
+        "text": {
+          "ja": "あっちにも続いて落ちているわ!",
+          "en": "There's a trail of them over there!"
+        }
+      },
+      {
+        "left": "cheer",
+        "bubble": "wide",
+        "se": "donjump",
+        "text": {
+          "ja": "これをたどればきっと、\nかっちゃんの元にたどり着くドン!",
+          "en": "If we follow them,\nwe'll find Katsu-chan for sure, don!"
+        }
+      },
+      {
+        "right": "think",
+        "bubble": "don_r",
+        "se": "norm",
+        "text": {
+          "ja": "すぐに追いかけましょう!\n(結界の気配も強まってきたわ!)",
+          "en": "Let's go after them now!\n(The barrier feels stronger, too!)"
+        }
+      }
+    ]
+  },
+  "music": "bgm",
+  "nodeTitles": [
+    {
+      "ja": "5-1"
+    },
+    {
+      "ja": "5-2"
+    },
+    {
+      "ja": "5-3"
+    },
+    {
+      "ja": "5-4"
+    },
+    {
+      "ja": "5-5"
+    }
+  ],
+  "route": {
+    "path": "route_path",
+    "marker": "route_marker",
+    "islands": "route_islands_5",
+    "islandsTop": "route_islands_top_5",
+    "barrier": true,
+    "markerX": [
+      -165,
+      191.5,
+      373.5,
+      550.5,
+      732.5,
+      904.4
+    ],
+    "streakX": [
+      -418.5,
+      -228.5,
+      6.5,
+      174.5,
+      238.5,
+      284.5
+    ],
+    "streakScale": [
+      1,
+      1,
+      1,
+      1,
+      1.246,
+      1.627
+    ],
+    "ringX": [
+      198.4,
+      380.4,
+      561.4,
+      738.4,
+      919.4
+    ],
+    "titleX": [
+      199.4,
+      380.1,
+      560.8,
+      741.5,
+      922.4
+    ],
+    "cursor": [
+      205.7,
+      180.4
+    ]
+  },
+  "cast": {
+    "right": {
+      "worried": {
+        "key": "amitie_worried",
+        "hop": 84
+      },
+      "bust_worried": {
+        "key": "amitie_bust_worried"
+      },
+      "smile": {
+        "key": "amitie_smile",
+        "hop": 84
+      },
+      "think": {
+        "key": "amitie_think",
+        "hop": 78
+      }
+    },
+    "left": {
+      "shock": {
+        "key": "don_shock",
+        "motion": "shake"
+      },
+      "cheer": {
+        "key": "don_cheer",
+        "motion": "jump"
+      },
+      "normal": {
+        "key": "don_normal"
+      },
+      "angry": {
+        "key": "don_angry",
+        "motion": "shake"
+      }
+    },
+    "bubbles": {
+      "wide": {
+        "key": "bubble_wide",
+        "x": 639,
+        "y": 272
+      },
+      "wide_r": {
+        "key": "bubble_wide",
+        "mirror": true,
+        "dx": 32,
+        "x": 639,
+        "y": 272
+      },
+      "burst": {
+        "key": "bubble_burst",
+        "x": 615,
+        "y": 272
+      },
+      "don_r": {
+        "key": "bubble_don",
+        "mirror": true,
+        "dx": 1,
+        "x": 640,
+        "y": 272
+      }
+    }
+  },
+  "cues": [
+    [
+      60,
+      "se_route1"
+    ],
+    [
+      84,
+      "se_route2"
+    ],
+    [
+      100,
+      "se_route3"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "route_path": [
+      0,
+      510
+    ],
+    "route_marker": [
+      0,
+      0
+    ],
+    "route_streak": [
+      0,
+      0
+    ],
+    "route_islands_5": [
+      2,
+      510
+    ],
+    "route_islands_top_5": [
+      3,
+      510
+    ],
+    "route_seal_aura": [
+      0,
+      0
+    ],
+    "route_seal": [
+      0,
+      0
+    ],
+    "route_pillar": [
+      0,
+      0
+    ],
+    "route_ring": [
+      0,
+      0
+    ],
+    "route_sparkle": [
+      0,
+      0
+    ],
+    "route_cursor": [
+      0,
+      0
+    ],
+    "talk_band": [
+      0,
+      11
+    ],
+    "talk_floor": [
+      0,
+      464
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "don_shock": [
+      2,
+      138
+    ],
+    "bubble_wide": [
+      344,
+      164
+    ],
+    "amitie_worried": [
+      836,
+      51
+    ],
+    "amitie_bust_worried": [
+      836,
+      -63
+    ],
+    "don_cheer": [
+      1,
+      151
+    ],
+    "don_normal": [
+      1,
+      188
+    ],
+    "don_angry": [
+      25,
+      174
+    ],
+    "bubble_burst": [
+      160,
+      104
+    ],
+    "amitie_smile": [
+      835,
+      50
+    ],
+    "amitie_think": [
+      793,
+      58
+    ],
+    "bubble_don": [
+      304,
+      148
+    ],
+    "amitie_bust": [
+      835,
+      -63
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_barrier": {
+      "ja": "結界",
+      "en": "Barrier",
+      "zh": "结界",
+      "ko": "결계"
+    },
+    "battle_story_next": {
+      "ja": "フチでセリフをおくる",
+      "en": "Rim: next line",
+      "zh": "敲鼓边：下一句",
+      "ko": "테두리: 다음 대사"
+    },
+    "battle_story_next_bond": {
+      "ja": "つづきは、絆レベル<c=#ff7a00>{bond}</c>で!",
+      "en": "Continued at Bond Lv <c=#ff7a00>{bond}</c>!",
+      "zh": "后续请在羁绊等级<c=#ff7a00>{bond}</c>观看!",
+      "ko": "다음 이야기는 인연 레벨 <c=#ff7a00>{bond}</c>에서!"
+    },
+    "battle_story_epilogue": {
+      "ja": "エピローグ",
+      "en": "Epilogue",
+      "zh": "尾声",
+      "ko": "에필로그"
+    },
+    "battle_story_final": {
+      "ja": "ファイナル",
+      "en": "Final",
+      "zh": "最终",
+      "ko": "파이널"
+    },
+    "battle_story_stage": {
+      "ja": "ステージ",
+      "en": "Stage",
+      "zh": "关卡",
+      "ko": "스테이지"
+    },
+    "battle_story_first_half": {
+      "ja": "前半",
+      "en": "First Half",
+      "zh": "前半",
+      "ko": "전반"
+    },
+    "battle_story_second_half": {
+      "ja": "後半",
+      "en": "Second Half",
+      "zh": "后半",
+      "ko": "후반"
+    },
+    "battle_stage_5": {
+      "ja": "しおさいの海辺",
+      "en": "Seaside of Tidal Breeze",
+      "zh": "潮声海边",
+      "ko": "파도 소리의 해변"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "route_path",
+          "x": 0,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_marker",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_streak",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_islands_5",
+          "x": 2,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_islands_top_5",
+          "x": 3,
+          "y": 510,
+          "center": false
+        },
+        {
+          "image": "route_seal_aura",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_seal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_pillar",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_ring",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_sparkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "route_cursor",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "talk_band",
+          "x": 0,
+          "y": 11,
+          "center": false
+        },
+        {
+          "image": "talk_floor",
+          "x": 0,
+          "y": 464,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "don_shock",
+          "x": 2,
+          "y": 138,
+          "center": false
+        },
+        {
+          "image": "bubble_wide",
+          "x": 344,
+          "y": 164,
+          "center": false
+        },
+        {
+          "image": "amitie_worried",
+          "x": 836,
+          "y": 51,
+          "center": false
+        },
+        {
+          "image": "amitie_bust_worried",
+          "x": 836,
+          "y": -63,
+          "center": false
+        },
+        {
+          "image": "don_cheer",
+          "x": 1,
+          "y": 151,
+          "center": false
+        },
+        {
+          "image": "don_normal",
+          "x": 1,
+          "y": 188,
+          "center": false
+        },
+        {
+          "image": "don_angry",
+          "x": 25,
+          "y": 174,
+          "center": false
+        },
+        {
+          "image": "bubble_burst",
+          "x": 160,
+          "y": 104,
+          "center": false
+        },
+        {
+          "image": "amitie_smile",
+          "x": 835,
+          "y": 50,
+          "center": false
+        },
+        {
+          "image": "amitie_think",
+          "x": 793,
+          "y": 58,
+          "center": false
+        },
+        {
+          "image": "bubble_don",
+          "x": 304,
+          "y": 148,
+          "center": false
+        },
+        {
+          "image": "amitie_bust",
+          "x": 835,
+          "y": -63,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "se_route1",
+        "se_route2",
+        "se_route3",
+        "se_nextlevel",
+        "se_absurd",
+        "se_norm",
+        "se_vslap",
+        "se_donjump"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "id": "event",
+  "kind": "intro",
+  "title": {
+    "ja": "event",
+    "en": "event"
+  },
+  "visual": "pytaiko-green",
+  "stage": 1,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "intro",
+    "pages": [
+      {
+        "panel": "rules_card_blue",
+        "sparkles": [
+          640,
+          374.3
+        ],
+        "items": [
+          {
+            "key": "event_logo",
+            "at": 0
+          },
+          {
+            "at": 0,
+            "x": 636,
+            "y": 530,
+            "size": 44,
+            "color": [
+              240,
+              90,
+              0,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 6,
+            "width": 900,
+            "text": {
+              "ja": "から、ラルコとマオウがやってきた!",
+              "en": "Rulco and Maou are here!"
+            }
+          },
+          {
+            "key": "event_burst",
+            "at": 0
+          },
+          {
+            "at": 0,
+            "x": 311,
+            "y": 162,
+            "size": 58,
+            "color": [
+              240,
+              90,
+              0,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 6,
+            "gap": 66,
+            "text": {
+              "ja": "スペシャル\nイベント!",
+              "en": "Special\nevent!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "event_panel_1",
+        "tab": {
+          "ja": "イベントの説明",
+          "en": "About the event"
+        },
+        "tab_span": [
+          272,
+          476,
+          107
+        ],
+        "loop": [
+          119,
+          155
+        ],
+        "items": [
+          {
+            "at": 39,
+            "x": 639,
+            "y": 198,
+            "size": 34,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 4,
+            "width": 900,
+            "text": {
+              "ja": "イベント中、<c=#ff8c00>必殺技</c>をうつと、",
+              "en": "During the event, <c=#ff8c00>special moves</c> can drop"
+            }
+          },
+          {
+            "at": 39,
+            "x": 639,
+            "y": 259,
+            "size": 40,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 4,
+            "width": 900,
+            "text": {
+              "ja": "<c=#ff8c00>ふしぎ玉</c>が入った<c=#ff8c00>宝箱</c>が出ることがある!",
+              "en": "<c=#ff8c00>treasure chests</c> holding <c=#ff8c00>mysterious orbs</c>!"
+            }
+          },
+          {
+            "key": "event_battle_shot",
+            "at": 39
+          },
+          {
+            "key": "event_chest_glow",
+            "at": 75
+          },
+          {
+            "key": "event_chest_ring",
+            "at": 75,
+            "to": 118
+          },
+          {
+            "key": "event_chest_ring",
+            "at": 135
+          },
+          {
+            "key": "event_lucky",
+            "at": 118,
+            "x": 930,
+            "y": 394,
+            "style": "light",
+            "text": {
+              "ja": "出たら\nラッキー!",
+              "en": "Lucky\nfind!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "event_panel_2",
+        "tab": {
+          "ja": "イベントの説明",
+          "en": "About the event"
+        },
+        "tab_span": [
+          372,
+          578,
+          107
+        ],
+        "loop": [
+          119,
+          155
+        ],
+        "items": [
+          {
+            "key": "event_rulco",
+            "at": 39
+          },
+          {
+            "at": 39,
+            "x": 455,
+            "y": 341,
+            "size": 34,
+            "text": {
+              "ja": "ラルコの必殺技\nゲット!",
+              "en": "Get Rulco's\nspecial move!"
+            }
+          },
+          {
+            "at": 39,
+            "x": 316,
+            "y": 238,
+            "size": 44,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 5,
+            "gap": 52,
+            "text": {
+              "ja": "<c=#ff8c00>ふしぎ玉</c>を\n100個あつめて",
+              "en": "Collect 100\n<c=#ff8c00>mysterious orbs</c>"
+            }
+          },
+          {
+            "key": "event_maou",
+            "at": 89
+          },
+          {
+            "at": 89,
+            "x": 955,
+            "y": 299,
+            "size": 20,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 3,
+            "text": {
+              "ja": "楽曲",
+              "en": "Song"
+            }
+          },
+          {
+            "at": 89,
+            "x": 955,
+            "y": 354,
+            "size": 32,
+            "text": {
+              "ja": "マオウのショウタイム\nゲット♪",
+              "en": "Get Maou's\nShowtime!"
+            }
+          },
+          {
+            "at": 89,
+            "x": 842,
+            "y": 238,
+            "size": 44,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 5,
+            "gap": 52,
+            "text": {
+              "ja": "さらに<c=#ff8c00>ふしぎ玉</c>を\n100個あつめて",
+              "en": "Then collect\n100 more <c=#ff8c00>orbs</c>"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "event_panel_3",
+        "tab": {
+          "ja": "イベントの説明",
+          "en": "About the event"
+        },
+        "tab_span": [
+          467,
+          669,
+          107
+        ],
+        "loop": [
+          115,
+          152
+        ],
+        "sound": [
+          103,
+          "se_popup"
+        ],
+        "items": [
+          {
+            "key": "event_band",
+            "at": 35
+          },
+          {
+            "at": 35,
+            "x": 640,
+            "y": 210,
+            "size": 38,
+            "color": [
+              240,
+              90,
+              0,
+              255
+            ],
+            "outline": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "thickness": 5,
+            "width": 900,
+            "text": {
+              "ja": "イベント中に、ふしぎ玉をあつめよう!",
+              "en": "Collect mysterious orbs during the event!"
+            }
+          },
+          {
+            "key": "event_select_shot",
+            "at": 35
+          },
+          {
+            "key": "event_counter",
+            "at": 35
+          },
+          {
+            "key": "event_counter_ring",
+            "at": 35,
+            "to": 53
+          },
+          {
+            "key": "event_counter_ring",
+            "at": 75,
+            "to": 93
+          },
+          {
+            "key": "event_counter_ring",
+            "at": 132
+          },
+          {
+            "key": "event_bubble_count",
+            "at": 35,
+            "x": 748,
+            "y": 348,
+            "size": 28,
+            "color": [
+              32,
+              32,
+              32,
+              255
+            ],
+            "gap": 34,
+            "text": {
+              "ja": "あつめた数は\nここでチェック!",
+              "en": "Check how many\nyou have here!"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "music": "bgm",
+  "twinkles": {
+    "x": 642.4,
+    "y": 360.2,
+    "spots": [
+      [
+        1,
+        217.65,
+        67.95,
+        0
+      ],
+      [
+        0.727,
+        -185,
+        188.4,
+        0
+      ],
+      [
+        0.455,
+        -176.6,
+        37.9,
+        0
+      ],
+      [
+        0.424,
+        -17.9,
+        32.75,
+        0
+      ],
+      [
+        0.606,
+        -221.15,
+        -74.25,
+        0
+      ],
+      [
+        0.424,
+        -185.9,
+        -277.25,
+        0
+      ],
+      [
+        0.424,
+        421.1,
+        -295.25,
+        0
+      ],
+      [
+        0.333,
+        444.2,
+        -277.75,
+        1
+      ],
+      [
+        0.303,
+        546.85,
+        -309.95,
+        0
+      ],
+      [
+        0.342,
+        609.25,
+        -197.7,
+        1
+      ],
+      [
+        0.303,
+        104.9,
+        -270.95,
+        0
+      ],
+      [
+        0.152,
+        -210.55,
+        -321.8,
+        0
+      ],
+      [
+        0.364,
+        -300.5,
+        -301.6,
+        1
+      ],
+      [
+        0.364,
+        -372.45,
+        -298.6,
+        0
+      ],
+      [
+        0.303,
+        -424.05,
+        -268.95,
+        1
+      ],
+      [
+        0.242,
+        -592.6,
+        -242.3,
+        0
+      ],
+      [
+        0.727,
+        -603.95,
+        -208.55,
+        1
+      ],
+      [
+        0.273,
+        -569.3,
+        66.85,
+        0
+      ],
+      [
+        0.183,
+        -337.2,
+        137.35,
+        1
+      ],
+      [
+        1,
+        -201.35,
+        61.95,
+        1
+      ],
+      [
+        0.636,
+        190.15,
+        190.9,
+        1
+      ],
+      [
+        0.364,
+        187.5,
+        32.4,
+        1
+      ],
+      [
+        0.364,
+        -137.5,
+        228.35,
+        1
+      ],
+      [
+        0.364,
+        -195.5,
+        -103.6,
+        1
+      ],
+      [
+        0.424,
+        -109.9,
+        -290.25,
+        1
+      ]
+    ]
+  },
+  "cues": [
+    [
+      6,
+      "vo_explain"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "prologue_world": [
+      0,
+      0
+    ],
+    "twinkle": [
+      0,
+      0
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "page_arrow": [
+      0,
+      0
+    ],
+    "rules_card_blue": [
+      0,
+      0
+    ],
+    "rules_sparkle_purple": [
+      0,
+      0
+    ],
+    "rules_sparkle_teal": [
+      0,
+      0
+    ],
+    "rules_sparkle_blue": [
+      0,
+      0
+    ],
+    "event_logo": [
+      76,
+      58
+    ],
+    "event_burst": [
+      101,
+      36
+    ],
+    "event_panel_1": [
+      0,
+      0
+    ],
+    "event_battle_shot": [
+      170,
+      294
+    ],
+    "event_chest_glow": [
+      346,
+      463
+    ],
+    "event_chest_ring": [
+      346,
+      463
+    ],
+    "event_lucky": [
+      720,
+      297
+    ],
+    "event_panel_2": [
+      0,
+      0
+    ],
+    "event_rulco": [
+      140,
+      254
+    ],
+    "event_maou": [
+      625,
+      259
+    ],
+    "event_panel_3": [
+      0,
+      0
+    ],
+    "event_band": [
+      136,
+      154
+    ],
+    "event_select_shot": [
+      136,
+      260
+    ],
+    "event_counter": [
+      345,
+      346
+    ],
+    "event_counter_ring": [
+      346,
+      347
+    ],
+    "event_bubble_count": [
+      579,
+      264
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_page": {
+      "ja": "フチでページいどう",
+      "en": "Rim: turn page",
+      "zh": "敲鼓边：翻页",
+      "ko": "테두리: 페이지 이동"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "prologue_world",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "twinkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "page_arrow",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_card_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_purple",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_teal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "event_logo",
+          "x": 76,
+          "y": 58,
+          "center": false
+        },
+        {
+          "image": "event_burst",
+          "x": 101,
+          "y": 36,
+          "center": false
+        },
+        {
+          "image": "event_panel_1",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "event_battle_shot",
+          "x": 170,
+          "y": 294,
+          "center": false
+        },
+        {
+          "image": "event_chest_glow",
+          "x": 346,
+          "y": 463,
+          "center": false
+        },
+        {
+          "image": "event_chest_ring",
+          "x": 346,
+          "y": 463,
+          "center": false
+        },
+        {
+          "image": "event_lucky",
+          "x": 720,
+          "y": 297,
+          "center": false
+        },
+        {
+          "image": "event_panel_2",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "event_rulco",
+          "x": 140,
+          "y": 254,
+          "center": false
+        },
+        {
+          "image": "event_maou",
+          "x": 625,
+          "y": 259,
+          "center": false
+        },
+        {
+          "image": "event_panel_3",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "event_band",
+          "x": 136,
+          "y": 154,
+          "center": false
+        },
+        {
+          "image": "event_select_shot",
+          "x": 136,
+          "y": 260,
+          "center": false
+        },
+        {
+          "image": "event_counter",
+          "x": 345,
+          "y": 346,
+          "center": false
+        },
+        {
+          "image": "event_counter_ring",
+          "x": 346,
+          "y": 347,
+          "center": false
+        },
+        {
+          "image": "event_bubble_count",
+          "x": 579,
+          "y": 264,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "vo_explain",
+        "se_popup"
+      ]
+    }
+  ]
+}

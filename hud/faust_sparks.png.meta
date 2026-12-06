@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: 083753dfc5523489aa147b9d4221744a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 370915542775663468
+    second: faust_sparks_0
+  - first:
+      213: 48348818269868794
+    second: faust_sparks_1
+  - first:
+      213: 468526161244732222
+    second: faust_sparks_2
+  - first:
+      213: -4319322987432104158
+    second: faust_sparks_3
+  - first:
+      213: 2971297377158311611
+    second: faust_sparks_4
+  - first:
+      213: 2338563314509950635
+    second: faust_sparks_5
+  - first:
+      213: -2231201650314356120
+    second: faust_sparks_6
+  - first:
+      213: 9154470545537051858
+    second: faust_sparks_7
+  - first:
+      213: 8955367696227546810
+    second: faust_sparks_8
+  - first:
+      213: 1198926219156486397
+    second: faust_sparks_9
+  - first:
+      213: 2280026885794834240
+    second: faust_sparks_10
+  - first:
+      213: 46916965530251198
+    second: faust_sparks_11
+  - first:
+      213: 6502080655158883060
+    second: faust_sparks_12
+  - first:
+      213: 3546662233812268181
+    second: faust_sparks_13
+  - first:
+      213: -2338073203470714754
+    second: faust_sparks_14
+  - first:
+      213: 3230013822833579564
+    second: faust_sparks_15
+  - first:
+      213: -333286825878235672
+    second: faust_sparks_16
+  - first:
+      213: -4790352031350204894
+    second: faust_sparks_17
+  - first:
+      213: -5711638943165669777
+    second: faust_sparks_18
+  - first:
+      213: 5853643423381199555
+    second: faust_sparks_19
+  - first:
+      213: 5968885682016818851
+    second: faust_sparks_20
+  - first:
+      213: -9114982067147484475
+    second: faust_sparks_21
+  - first:
+      213: 9035900583245922664
+    second: faust_sparks_22
+  - first:
+      213: 379224473917496063
+    second: faust_sparks_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: faust_sparks_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 416
+        width: 56
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b80d098b1c52500800000000000000
+      internalID: 370915542775663468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 448
+        width: 45
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2194a7ef4cba000800000000000000
+      internalID: 48348818269868794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_2
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 463
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b38f0bf0a808600800000000000000
+      internalID: 468526161244732222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_3
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 356
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f2eefa0aeae04c0800000000000000
+      internalID: -4319322987432104158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_4
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 347
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe229fc83b2c3920800000000000000
+      internalID: 2971297377158311611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 375
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae202eb1fe347020800000000000000
+      internalID: 2338563314509950635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_6
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 344
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5fb2abed2901e0800000000000000
+      internalID: -2231201650314356120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 294
+        width: 55
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc238d65763b0f70800000000000000
+      internalID: 9154470545537051858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_8
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 325
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6b6aed87bd74c70800000000000000
+      internalID: 8955367696227546810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_9
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 281
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df879bc4b0173a010800000000000000
+      internalID: 1198926219156486397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 221
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047242e5f5844af10800000000000000
+      internalID: 2280026885794834240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 245
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfae584bbea6a000800000000000000
+      internalID: 46916965530251198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_12
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 245
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f23fa708e70c3a50800000000000000
+      internalID: 6502080655158883060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 151
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5947ca8b286483130800000000000000
+      internalID: 3546662233812268181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_14
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 170
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78b4402fce7d8fd0800000000000000
+      internalID: -2338073203470714754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 180
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26d891657053dc20800000000000000
+      internalID: 3230013822833579564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_16
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 183
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5d53fc56def5bf0800000000000000
+      internalID: -333286825878235672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 133
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226dc463530458db0800000000000000
+      internalID: -4790352031350204894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_18
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 129
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e925b84ae2cb0b0800000000000000
+      internalID: -5711638943165669777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_19
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 86
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca107cfda15c3150800000000000000
+      internalID: 5853643423381199555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_20
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 54
+        width: 48
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6178d37edb5d250800000000000000
+      internalID: 5968885682016818851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_21
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 73
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c25e996a14118180800000000000000
+      internalID: -9114982067147484475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_22
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 30
+        width: 39
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8614e1ac4b7f56d70800000000000000
+      internalID: 9035900583245922664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: faust_sparks_23
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 58
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa9cf956a6434500800000000000000
+      internalID: 379224473917496063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      faust_sparks_0: 370915542775663468
+      faust_sparks_1: 48348818269868794
+      faust_sparks_10: 2280026885794834240
+      faust_sparks_11: 46916965530251198
+      faust_sparks_12: 6502080655158883060
+      faust_sparks_13: 3546662233812268181
+      faust_sparks_14: -2338073203470714754
+      faust_sparks_15: 3230013822833579564
+      faust_sparks_16: -333286825878235672
+      faust_sparks_17: -4790352031350204894
+      faust_sparks_18: -5711638943165669777
+      faust_sparks_19: 5853643423381199555
+      faust_sparks_2: 468526161244732222
+      faust_sparks_20: 5968885682016818851
+      faust_sparks_21: -9114982067147484475
+      faust_sparks_22: 9035900583245922664
+      faust_sparks_23: 379224473917496063
+      faust_sparks_3: -4319322987432104158
+      faust_sparks_4: 2971297377158311611
+      faust_sparks_5: 2338563314509950635
+      faust_sparks_6: -2231201650314356120
+      faust_sparks_7: 9154470545537051858
+      faust_sparks_8: 8955367696227546810
+      faust_sparks_9: 1198926219156486397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

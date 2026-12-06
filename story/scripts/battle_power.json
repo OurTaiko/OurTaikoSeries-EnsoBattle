@@ -1,0 +1,630 @@
+{
+  "id": "battle_power",
+  "kind": "intro",
+  "title": {
+    "ja": "バトルパワーの説明",
+    "en": "About Battle Power"
+  },
+  "visual": "pytaiko-green",
+  "stage": 1,
+  "node": 0,
+  "half": "",
+  "nextBond": 0,
+  "epilogue": false,
+  "scene": {
+    "kind": "intro",
+    "pages": [
+      {
+        "panel": "rules_card_blue",
+        "sparkles": [
+          639.95,
+          374.25
+        ],
+        "title": {
+          "ja": "バトルパワーの説明",
+          "en": "About Battle Power"
+        }
+      },
+      {
+        "panel": "rules_panel_blue",
+        "loop": [
+          84,
+          123
+        ],
+        "tab": {
+          "ja": "バトルパワーの説明",
+          "en": "About Battle Power"
+        },
+        "header": {
+          "ja": "バトルパワーとは",
+          "en": "What is Battle Power?"
+        },
+        "items": [
+          {
+            "key": "power_hud_shot",
+            "at": 34
+          },
+          {
+            "key": "power_meter",
+            "at": 35
+          },
+          {
+            "key": "power_meter_ring",
+            "at": 35,
+            "to": 83
+          },
+          {
+            "key": "power_meter_ring",
+            "at": 100
+          },
+          {
+            "key": "power_bubble_strength",
+            "at": 35,
+            "x": 292,
+            "y": 228,
+            "text": {
+              "ja": "「つよさ」を\nすうちにしたもの",
+              "en": "Your strength\nas a number"
+            }
+          },
+          {
+            "key": "power_burst",
+            "at": 82,
+            "x": 380,
+            "y": 509,
+            "style": "light",
+            "text": {
+              "ja": "すうちがたかいほど\nつよい!",
+              "en": "The higher it is,\nthe stronger you are!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "rules_panel_blue",
+        "tab": {
+          "ja": "バトルパワーの説明",
+          "en": "About Battle Power"
+        },
+        "header": {
+          "ja": "バトルパワーをあげるポイント",
+          "en": "How to raise Battle Power"
+        },
+        "items": [
+          {
+            "key": "power_bond",
+            "at": 35,
+            "x": 396,
+            "y": 338,
+            "text": {
+              "ja": "絆レベルをあげる!",
+              "en": "Raise your bond level!"
+            }
+          },
+          {
+            "key": "power_play_shot",
+            "at": 83
+          },
+          {
+            "key": "power_bubble_play",
+            "at": 83,
+            "x": 914,
+            "y": 538,
+            "text": {
+              "ja": "うまく演奏する!",
+              "en": "Play well!"
+            }
+          }
+        ]
+      },
+      {
+        "panel": "rules_panel_blue",
+        "loop": [
+          95,
+          132
+        ],
+        "tab": {
+          "ja": "バトルパワーの説明",
+          "en": "About Battle Power"
+        },
+        "header": {
+          "ja": "バトルパワーのきろく",
+          "en": "Battle Power records"
+        },
+        "items": [
+          {
+            "key": "power_result_card",
+            "at": 35
+          },
+          {
+            "key": "power_result_ring",
+            "at": 35,
+            "to": 94
+          },
+          {
+            "key": "power_result_ring",
+            "at": 111
+          },
+          {
+            "key": "power_bubble_measure",
+            "at": 35,
+            "x": 264,
+            "y": 277,
+            "text": {
+              "ja": "演奏するたび\nバトルパワーをはかるよ",
+              "en": "Your Battle Power is\nmeasured every song"
+            }
+          },
+          {
+            "key": "rules_arrow",
+            "at": 82,
+            "dx": 28,
+            "fade": 5,
+            "slide": -26
+          },
+          {
+            "key": "power_best_card",
+            "at": 90
+          },
+          {
+            "key": "power_best_ring",
+            "at": 92,
+            "to": 94
+          },
+          {
+            "key": "power_best_ring",
+            "at": 111
+          },
+          {
+            "key": "power_bubble_record",
+            "at": 94,
+            "x": 1058,
+            "y": 429,
+            "text": {
+              "ja": "まえよりつよいと\nきろくされる!",
+              "en": "Beat your best\nto save it!"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "music": "bgm",
+  "twinkles": {
+    "x": 642.4,
+    "y": 360.2,
+    "spots": [
+      [
+        1,
+        217.65,
+        67.95,
+        0
+      ],
+      [
+        0.727,
+        -185,
+        188.4,
+        0
+      ],
+      [
+        0.455,
+        -176.6,
+        37.9,
+        0
+      ],
+      [
+        0.424,
+        -17.9,
+        32.75,
+        0
+      ],
+      [
+        0.606,
+        -221.15,
+        -74.25,
+        0
+      ],
+      [
+        0.424,
+        -185.9,
+        -277.25,
+        0
+      ],
+      [
+        0.424,
+        421.1,
+        -295.25,
+        0
+      ],
+      [
+        0.333,
+        444.2,
+        -277.75,
+        1
+      ],
+      [
+        0.303,
+        546.85,
+        -309.95,
+        0
+      ],
+      [
+        0.342,
+        609.25,
+        -197.7,
+        1
+      ],
+      [
+        0.303,
+        104.9,
+        -270.95,
+        0
+      ],
+      [
+        0.152,
+        -210.55,
+        -321.8,
+        0
+      ],
+      [
+        0.364,
+        -300.5,
+        -301.6,
+        1
+      ],
+      [
+        0.364,
+        -372.45,
+        -298.6,
+        0
+      ],
+      [
+        0.303,
+        -424.05,
+        -268.95,
+        1
+      ],
+      [
+        0.242,
+        -592.6,
+        -242.3,
+        0
+      ],
+      [
+        0.727,
+        -603.95,
+        -208.55,
+        1
+      ],
+      [
+        0.273,
+        -569.3,
+        66.85,
+        0
+      ],
+      [
+        0.183,
+        -337.2,
+        137.35,
+        1
+      ],
+      [
+        1,
+        -201.35,
+        61.95,
+        1
+      ],
+      [
+        0.636,
+        190.15,
+        190.9,
+        1
+      ],
+      [
+        0.364,
+        187.5,
+        32.4,
+        1
+      ],
+      [
+        0.364,
+        -137.5,
+        228.35,
+        1
+      ],
+      [
+        0.364,
+        -195.5,
+        -103.6,
+        1
+      ],
+      [
+        0.424,
+        -109.9,
+        -290.25,
+        1
+      ]
+    ]
+  },
+  "cues": [
+    [
+      6,
+      "vo_explain"
+    ]
+  ],
+  "layout": {
+    "hint_face": [
+      1155,
+      42
+    ],
+    "prologue_world": [
+      0,
+      0
+    ],
+    "twinkle": [
+      0,
+      0
+    ],
+    "hint_rim": [
+      1155,
+      42
+    ],
+    "page_arrow": [
+      0,
+      0
+    ],
+    "rules_card_blue": [
+      0,
+      0
+    ],
+    "rules_sparkle_purple": [
+      0,
+      0
+    ],
+    "rules_sparkle_teal": [
+      0,
+      0
+    ],
+    "rules_sparkle_blue": [
+      0,
+      0
+    ],
+    "rules_panel_blue": [
+      0,
+      0
+    ],
+    "power_hud_shot": [
+      632,
+      274
+    ],
+    "power_meter": [
+      191,
+      255
+    ],
+    "power_meter_ring": [
+      193,
+      259
+    ],
+    "power_bubble_strength": [
+      33,
+      131
+    ],
+    "power_burst": [
+      123,
+      399
+    ],
+    "power_bond": [
+      141,
+      222
+    ],
+    "power_play_shot": [
+      643,
+      278
+    ],
+    "power_bubble_play": [
+      757,
+      368
+    ],
+    "power_result_card": [
+      196,
+      246
+    ],
+    "power_result_ring": [
+      196,
+      248
+    ],
+    "power_bubble_measure": [
+      35,
+      127
+    ],
+    "rules_arrow": [
+      612,
+      353
+    ],
+    "power_best_card": [
+      598,
+      231
+    ],
+    "power_best_ring": [
+      598,
+      235
+    ],
+    "power_bubble_record": [
+      828,
+      234
+    ]
+  },
+  "words": {
+    "battle_story_end": {
+      "ja": "面でおしまい",
+      "en": "Face: finish",
+      "zh": "敲鼓面：结束",
+      "ko": "면: 끝내기"
+    },
+    "battle_story_page": {
+      "ja": "フチでページいどう",
+      "en": "Rim: turn page",
+      "zh": "敲鼓边：翻页",
+      "ko": "테두리: 페이지 이동"
+    }
+  },
+  "pages": [
+    {
+      "layers": [
+        {
+          "image": "hint_face",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "prologue_world",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "twinkle",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "hint_rim",
+          "x": 1155,
+          "y": 42,
+          "center": false
+        },
+        {
+          "image": "page_arrow",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_card_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_purple",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_teal",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_sparkle_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "rules_panel_blue",
+          "x": 0,
+          "y": 0,
+          "center": false
+        },
+        {
+          "image": "power_hud_shot",
+          "x": 632,
+          "y": 274,
+          "center": false
+        },
+        {
+          "image": "power_meter",
+          "x": 191,
+          "y": 255,
+          "center": false
+        },
+        {
+          "image": "power_meter_ring",
+          "x": 193,
+          "y": 259,
+          "center": false
+        },
+        {
+          "image": "power_bubble_strength",
+          "x": 33,
+          "y": 131,
+          "center": false
+        },
+        {
+          "image": "power_burst",
+          "x": 123,
+          "y": 399,
+          "center": false
+        },
+        {
+          "image": "power_bond",
+          "x": 141,
+          "y": 222,
+          "center": false
+        },
+        {
+          "image": "power_play_shot",
+          "x": 643,
+          "y": 278,
+          "center": false
+        },
+        {
+          "image": "power_bubble_play",
+          "x": 757,
+          "y": 368,
+          "center": false
+        },
+        {
+          "image": "power_result_card",
+          "x": 196,
+          "y": 246,
+          "center": false
+        },
+        {
+          "image": "power_result_ring",
+          "x": 196,
+          "y": 248,
+          "center": false
+        },
+        {
+          "image": "power_bubble_measure",
+          "x": 35,
+          "y": 127,
+          "center": false
+        },
+        {
+          "image": "rules_arrow",
+          "x": 612,
+          "y": 353,
+          "center": false
+        },
+        {
+          "image": "power_best_card",
+          "x": 598,
+          "y": 231,
+          "center": false
+        },
+        {
+          "image": "power_best_ring",
+          "x": 598,
+          "y": 235,
+          "center": false
+        },
+        {
+          "image": "power_bubble_record",
+          "x": 828,
+          "y": 234,
+          "center": false
+        }
+      ],
+      "sounds": [
+        "vo_explain"
+      ]
+    }
+  ]
+}
